@@ -43,13 +43,13 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 </style>
 <canvas id="c"></canvas>
 <div id="msg">ガラスを2回トントンしてみて</div>
-<div id="top"><button id="mebtn" aria-label="プロフィール"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.200"/><path d="M4 21c.8-4.500 4-6.500 8-6.500s7.200 2 8 6.500"/></svg></button><button id="cabbtn" aria-label="棚"><svg viewBox="0 0 24 24"><path d="M3 11h18M3 21h18M6 11V6.500h4V11M14 11V4.500h4V11M7 21v-5.500h4V21M14.500 21v-6.500h3.500V21"/></svg></button><button id="jarbtn" aria-label="瓶を選ぶ"><svg viewBox="0 0 24 24"><path d="M8 3h8v3.5H8zM8 6.5C5.5 8 5 10 5 12.500V17a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-4.500c0-2.500-.5-4.500-3-6"/></svg></button><button id="stybtn" aria-label="絵柄を選ぶ"><svg viewBox="0 0 24 24"><path d="M20 4c-5 2.500-8.500 6-10.500 10l2.500 2.500C16 14.500 19 10 20 4ZM9 15c-3 0-3 3-5.500 4.500C7 21.500 11 20.500 11.500 17"/></svg></button><button id="bgbtn" aria-label="背景を選ぶ"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3.500"/><circle cx="8.500" cy="9.500" r="1.600"/><path d="m4 18 5.500-5.500 3.500 3 3-3.500 4.500 4.500"/></svg></button><button id="stop" aria-label="時間を止める"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button><button id="cam" aria-label="写真を撮る"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.500-2.500h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></button></div>
-<div id="panel"><button id="fold" type="button"></button><div id="tabs"><span>ゆか</span><button id="fcbtn" type="button" aria-label="ゆかの色をかえる">🎨 色</button><button data-w="room">🪵 木</button><button data-w="nature">🌱 芝生</button><button data-w="tatami">🎋 畳</button><button data-w="white">🤍 白い木</button><button data-w="tile">🏁 タイル</button><button data-w="stone">🪨 石畳</button><button data-w="sand">🐚 砂浜</button><button data-w="snow">⛄ 雪</button><button data-w="field">🌼 お花畑</button><button data-w="cloud">☁️ 雲の上</button></div><div id="cats"></div><div id="shelf"></div></div>
+<div id="top"><button id="mebtn" aria-label="プロフィール"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.200"/><path d="M4 21c.8-4.500 4-6.500 8-6.500s7.200 2 8 6.500"/></svg></button><button id="cabbtn" aria-label="棚"><svg viewBox="0 0 24 24"><path d="M3 11h18M3 21h18M6 11V6.500h4V11M14 11V4.500h4V11M7 21v-5.500h4V21M14.500 21v-6.500h3.500V21"/></svg></button><button id="jarbtn" aria-label="瓶を選ぶ"><svg viewBox="0 0 24 24"><path d="M8 3h8v3.5H8zM8 6.5C5.5 8 5 10 5 12.500V17a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-4.500c0-2.500-.5-4.500-3-6"/></svg></button><button id="stybtn" aria-label="絵柄を選ぶ"><svg viewBox="0 0 24 24"><path d="M20 4c-5 2.500-8.500 6-10.500 10l2.500 2.500C16 14.500 19 10 20 4ZM9 15c-3 0-3 3-5.500 4.500C7 21.500 11 20.500 11.500 17"/></svg></button><button id="bgbtn" aria-label="背景を選ぶ"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3.500"/><circle cx="8.500" cy="9.500" r="1.600"/><path d="m4 18 5.500-5.500 3.500 3 3-3.500 4.500 4.500"/></svg></button><button id="stop" aria-label="時間を止める"><svg viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg></button><button id="fcbtn" type="button" aria-label="床" title="床"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.500l9.500 6-9.500 6-9.500-6z M7.250 7.500l9.500 6 M16.750 7.500l-9.500 6 M2.500 10.500v2.500l9.500 6 9.500-6v-2.500 M12 16.500v2.500"/></svg></button><button id="cam" aria-label="写真を撮る"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.500-2.500h7L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.500"/></svg></button></div>
+<div id="panel"><button id="fold" type="button"></button><div id="tabs"><span>ゆか</span><button data-w="room">🪵 木</button><button data-w="nature">🌱 芝生</button><button data-w="tatami">🎋 畳</button><button data-w="white">🤍 白い木</button><button data-w="tile">🏁 タイル</button><button data-w="stone">🪨 石畳</button><button data-w="sand">🐚 砂浜</button><button data-w="snow">⛄ 雪</button><button data-w="field">🌼 お花畑</button><button data-w="sea">🌊 海</button><button data-w="cloud">☁️ 雲の上</button></div><div id="cats"></div><div id="shelf"></div></div>
 <style>
 #rot{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(152px + env(safe-area-inset-bottom));display:none;gap:8px;flex-wrap:wrap;justify-content:center;width:min(96vw,520px)}
 #rot button{height:48px;min-width:48px;border-radius:24px;background:#f6ecdfee;padding:0 12px;font-size:15px;white-space:nowrap}
 </style>
-<div id="rot"><button data-r="1">↺ 左へ</button><button data-r="-1">右へ ↻</button><button data-r="s-">小さく</button><button data-r="s+">大きく</button><button data-r="c">色</button><button data-r="v">形をかえる</button><button data-r="x">しまう</button><button data-r="0">✓</button></div>
+<div id="rot"><button data-r="1">↺ 左へ</button><button data-r="-1">右へ ↻</button><button data-r="s-">小さく</button><button data-r="s+">大きく</button><button data-r="c">色</button><button data-r="u">2階へ</button><button data-r="x">しまう</button><button data-r="0">✓</button></div>
 <style>
 #jars{position:fixed;left:0;right:0;bottom:0;padding:10px 8px calc(12px + env(safe-area-inset-bottom));display:none;gap:8px;justify-content:center}
 #jars button{width:min(18vw,78px);height:80px;padding:4px 0;border-radius:20px;background:#f6ecdfee}
@@ -64,7 +64,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}
 #bgs small{display:block;font-size:10px}
 #bgs button.sel{background:#8fa082;color:#fff}
 </style>
-<div id="bgs"><p><span>1</span>時間を選ぶ</p><div><button data-t="morning"><b>🌅</b><small>朝</small></button><button data-t="day"><b>☀️</b><small>昼</small></button><button data-t="evening"><b>🌇</b><small>夕方</small></button><button data-t="night"><b>🌙</b><small>夜</small></button></div><p><span>2</span>天気を選ぶ</p><div><button data-w="sunny"><b>✨</b><small>はれ</small></button><button data-w="cloudy"><b>☁️</b><small>くもり</small></button><button data-w="rain"><b>☔</b><small>あめ</small></button><button data-w="snow"><b>❄️</b><small>ゆき</small></button><button data-w="sakura"><b>🌸</b><small>さくら</small></button><button data-w="leaf"><b>🍃</b><small>木もれ日</small></button></div></div>
+<div id="bgs"><p>時間を選ぶ</p><div><button data-t="morning"><b>🌅</b><small>朝</small></button><button data-t="day"><b>☀️</b><small>昼</small></button><button data-t="evening"><b>🌇</b><small>夕方</small></button><button data-t="night"><b>🌙</b><small>夜</small></button></div><p>天気を選ぶ</p><div><button data-w="sunny"><b>✨</b><small>はれ</small></button><button data-w="cloudy"><b>☁️</b><small>くもり</small></button><button data-w="rain"><b>☔</b><small>あめ</small></button><button data-w="snow"><b>❄️</b><small>ゆき</small></button><button data-w="sakura"><b>🌸</b><small>さくら</small></button><button data-w="leaf"><b>🍃</b><small>木もれ日</small></button></div></div>
 <style>
 #tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(97px + env(safe-area-inset-bottom));display:flex;gap:4px;padding:4px;border-radius:26px;background:#f6ecdfb0}
 #tabs button{height:40px;padding:0 16px;border-radius:22px;background:none;font-size:14px;white-space:nowrap}
@@ -116,6 +116,50 @@ body.folded #rot{bottom:calc(68px + env(safe-area-inset-bottom))!important}
 #tabs::-webkit-scrollbar{display:none}
 #tabs>*{flex:none}
 </style>
+<style>
+</style>
+<style>
+#panel #mixbtn{position:absolute;top:7px;left:10px;display:flex;align-items:center;gap:5px;height:32px;padding:0 10px;border-radius:17px;background:#fff;border:1px solid #4e382d14;box-shadow:0 2px 8px #4e382d12;color:#4e382d;font-size:11px;font-weight:500}
+#mixbtn span{font-size:13px}
+body.folded #panel #mixbtn{display:none}
+#mix{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(8px + env(safe-area-inset-bottom));width:calc(100% - 16px);max-width:520px;display:none;flex-direction:column;gap:10px;padding:12px;border-radius:28px;background:#fffaf4e0;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 6px 24px #4e382d1c;color:#4e382d;box-sizing:border-box}
+#mix button{color:inherit;height:38px;padding:0 12px;border-radius:19px;background:#f3e8dc;border:1.5px solid transparent;font-size:11.5px;white-space:nowrap}
+#mix button.sel{background:#fff;border-color:#6f7f66}
+#mix header{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;padding-left:6px}
+#mix header button.ok{background:#6f7f66;color:#fff}
+#mix .row{display:flex;gap:6px;overflow-x:auto;touch-action:pan-x;scrollbar-width:none}
+#mix .row button{flex:none}
+#mix small{font-size:10.5px;opacity:.7;padding-left:6px;margin-bottom:-4px}
+#mix .three,#mix .two{display:grid;gap:6px;grid-template-columns:repeat(3,1fr)}
+#mix .two{grid-template-columns:1fr 1fr}
+</style>
+<style>@media(max-width:430px){html body #top{gap:4px!important;right:6px!important}html body #top button{width:41px!important;height:41px!important}}
+@media(max-width:370px){html body #top{gap:3px!important;right:4px!important}html body #top button{width:37px!important;min-width:0!important;height:37px!important}}</style>
+<style>
+html body #tabs{display:none!important}
+#panel #cats{border-top:0!important;padding-top:0!important}
+#mix .seg,#paint .seg{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:3px;padding:3px;border-radius:22px;background:#f3e8dc}
+#mix .seg button,#paint .seg button{height:36px;padding:0 4px;border-radius:19px;background:transparent;border:0;color:#4e382d;font-size:12px;font-weight:500}
+#mix .seg button.sel,#paint .seg button.sel{background:#fff;box-shadow:0 2px 8px #4e382d14}
+#mix .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#mix .grid button{padding:0 4px;height:36px}
+#paint,#mix{max-height:62vh;overflow-y:auto}
+</style>
+<style>
+html body #cab li .nm{display:flex;align-items:center;justify-content:center;gap:5px;max-width:100%;min-height:0;padding:1px 10px;margin:0 auto;border-radius:16px;font-size:12px!important;background:none;border:0;box-shadow:none;color:inherit;font:inherit;position:relative;z-index:2;pointer-events:auto;width:auto;height:auto}
+#cab li .nm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#cab li .nm i{font-style:normal;opacity:.55;flex:none}
+#cab li .nmin{position:relative;z-index:2;pointer-events:auto;display:block;width:100%;box-sizing:border-box;height:36px;margin:2px 0;padding:0 10px;border-radius:18px;border:1.5px solid #6f7f66;background:#fff;color:#4e382d;font:500 16px "Zen Maru Gothic",sans-serif;text-align:center;outline:none}
+</style>
+<style>
+html body #cab li{padding-bottom:48px}
+html body #cab li::after{bottom:48px}
+html body #cab li .nm,html body #cab li .nmin{position:absolute!important;left:50%;right:auto;bottom:4px;transform:translateX(-50%);margin:0;box-sizing:border-box;height:36px}
+html body #cab li .nm{width:max-content;max-width:calc(100% - 12px);padding:0 14px;border-radius:19px;background:#fffaf4;box-shadow:0 2px 9px #4e382d22;font-size:13px!important;font-weight:500}
+html body #cab li .nm i{opacity:.75;color:#6f7f66;font-size:14px}
+html body #cab li .nmin{width:calc(100% - 6px)}
+</style>
+<div id="mix"></div>
 <div id="paint"></div>
 <div id="photo"><img alt="撮った写真"><div>長押し（パソコンは右クリック）で保存できます</div><button>とじる</button></div>
 <style>
@@ -192,6 +236,17 @@ body{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",system-ui,sans-se
 #me .pick button.sel{border-color:var(--on)}
 #me .pick img{width:100%;height:100%;object-fit:contain;display:block}
 #me .pick span{position:absolute;left:6px;right:6px;bottom:6px;font-size:10px;background:#fffaf4e0;border-radius:12px;padding:3px}
+</style>
+<style>
+#me .bk{width:min(100% - 32px,420px);margin:18px auto calc(32px + env(safe-area-inset-bottom));padding:18px;border-radius:28px;background:#fffaf4b0;display:flex;flex-direction:column;gap:10px;box-sizing:border-box}
+#me .bk h2{margin:0;font-size:13px;font-weight:500;text-align:center}
+#me .bk p{margin:0;font-size:11.5px;line-height:1.7}
+#me .bk small{font-size:10.5px;opacity:.7;text-align:center}
+#me .bk button{min-height:46px;border-radius:24px;background:#f3e8dc;color:inherit;font:500 13px "Zen Maru Gothic",sans-serif}
+#me .bk button.main{background:#6f7f66;color:#fff}
+#me .bk .note{padding:10px 12px;border-radius:18px;background:#e7eddf}
+#me .bk .note.bad{background:#f8dedb}
+#me .bk .ask2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 </style>
 <div id="me"><header><h1></h1><button></button></header><div class="body"></div></div>
 <div id="cab"><header><h1>わたしの棚</h1><button id="cabclose">とじる</button></header><ul></ul></div>
@@ -298,9 +353,26 @@ const FLOORS={room:roomF,nature:grassF};
  g=mk('cloud',0xe4e3f1);
  for(let i=0;i<34;i++){const[x,z]=at(i,34);blob(g,.3+rnd(i)*.2,[0xffffff,0xf8eef6,0xeef2fb][i%3],x,z,[1,.16,1])}
 }
-function showFloor(){for(const k in FLOORS)FLOORS[k].visible=k==world}
+{const g=FLOORS.sea=new THREE.Group();jar.add(g);Y(g,FR,FR,.14,0x7fc3d3,0,FY-.07,0);
+ const at=(i,n,R_=2.25)=>{const a=i*2.4,r=Math.sqrt((i+.5)/n)*R_;return[Math.cos(a)*r,Math.sin(a)*r]},b=(r,c,x,z,sc,y=.004)=>{const m=O(g,r,c,x,FY+y,z,sc);m.castShadow=false;return m};
+ for(let i=0;i<14;i++){const[x,z]=at(i,14,2);b(.42,0x63adc3,x,z,[1.2,.035,.75],.002)}
+ for(let i=0;i<30;i++){const[x,z]=at(i,30,2.2);b(.24,0xbfe6ea,x,z,[1,.06,.17],.012).rotation.y=Math.sin(i*3)*.35}
+ for(let i=0;i<22;i++){const[x,z]=at(i+.5,22,2.25);b(.055,0xffffff,x,z,[1,.25,1],.015)}
+ for(let i=0;i<5;i++){const[x,z]=at(i+.3,5,1.9),a=i*2.1,m=b(.13,0xf29b6b,x,z,[1,.14,.5],.018);m.rotation.y=a;const t=b(.075,0xf29b6b,x-Math.cos(a)*.17,z+Math.sin(a)*.17,[.6,.14,.85],.018);t.rotation.y=a}
+}
+let mix=null;
+const okMix=m=>m&&typeof m=='object'&&Object.hasOwn(FLOORS,m.b)?{b:m.b,s:[0,1,2].includes(m.s)?m.s:0,r:(m.r|0)&7}:null;
+for(const k in FLOORS){const u={value:new THREE.Vector3()};FLOORS[k].userData.mix=u;FLOORS[k].traverse(o=>{if(!o.isMesh)return;
+ o.material.onBeforeCompile=sh=>{THREE.MeshStandardMaterial.prototype.onBeforeCompile(sh);sh.uniforms.uMix=u;
+  sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec2 vFl;').replace('#include <project_vertex>','#include <project_vertex>\nvFl=(modelMatrix*vec4(transformed,1.)).xz;');
+  sh.fragmentShader=sh.fragmentShader.replace('void main() {',`uniform vec3 uMix;varying vec2 vFl;
+void main() {
+if(uMix.x>.5){float c=cos(uMix.z),s=sin(uMix.z);vec2 p=mat2(c,s,-s,c)*vFl;bool in_;
+if(uMix.y<.5)in_=p.y>.18*sin(p.x*2.3);else if(uMix.y<1.5)in_=length(p)<1.4+.12*sin(atan(p.y,p.x)*5.);else in_=abs(p.y-.35*sin(p.x*1.5))<.55;
+if(uMix.x<1.5?in_:!in_)discard;}`)};
+ o.material.customProgramCacheKey=()=>'floor'})}
+function showFloor(){const b=mix&&mix.b!=world?mix.b:null;for(const k in FLOORS){const g=FLOORS[k];g.visible=k==world||k==b;g.userData.mix.value.set(b?(k==b?2:1):0,mix?mix.s:0,mix?mix.r*Math.PI/4:0)}}
 const floor=mesh(jar,new THREE.CircleGeometry(FR,48),new THREE.MeshBasicMaterial({visible:false}),0,FY,0,false);floor.rotation.x=-Math.PI/2;
-Y(roomF,1.25,1.25,.03,0x9d3b36,.25,FY+.02,.3);
 // glass
 const glassMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{},
 vertexShader:`varying vec3 n,v,w;void main(){vec4 p=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);v=-p.xyz;w=position;gl_Position=projectionMatrix*p;}`,
@@ -329,16 +401,28 @@ for(const m of[...lids.children]){lids.remove(m);m.geometry.dispose()}shape.lid(
 document.querySelectorAll('#jars button').forEach(b=>b.classList.toggle('sel',b.dataset.k==k));
 try{localStorage.setItem('nekojar1shape',k)}catch(e){}}
 {const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,4,64,64,64);g.addColorStop(0,'rgba(60,35,25,.32)');g.addColorStop(1,'rgba(60,35,25,0)');x.fillStyle=g;x.fillRect(0,0,128,128);
-const m=mesh(jar,new THREE.PlaneGeometry(8.5,8.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}),0,-2.55,0,false);m.rotation.x=-Math.PI/2;m.receiveShadow=false}
+const m=mesh(jar,new THREE.PlaneGeometry(8.5,8.5),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}),0,-2.55,0,false);m.rotation.x=-Math.PI/2;m.receiveShadow=false;m.visible=false}
 // furniture
 const TREES=['まる','もこもこ','とんがり','すらっと','しだれ'];
-function tree(g,[a,b,c],bark){const v=g.userData.v||0;Y(g,.12,.17,1,bark,0,.5,0);
+function tree(g,[a,b,c],bark,v=g.userData.v||0){Y(g,.12,.17,1,bark,0,.5,0);
 if(v==0){O(g,.6,a,0,1.3,0,[1,.88,1]);O(g,.42,b,.35,1.58,.15);O(g,.4,c,-.32,1.58,-.1)}
 else if(v==1){O(g,.48,a,0,1.25,0);for(let i=0;i<7;i++){const t=i*.898;O(g,.33,[a,b,c][i%3],Math.cos(t)*.43,1.2+(i%3)*.18,Math.sin(t)*.43)}O(g,.38,b,0,1.75,0)}
 else if(v==2){for(let i=0;i<4;i++)mesh(g,new THREE.ConeGeometry(.72-i*.14,.75,16),[c,a,a,b][i],0,1.05+i*.36,0)}
 else if(v==3){O(g,.48,a,0,1.55,0,[.85,1.65,.85]);O(g,.25,b,.24,1.3,.18,[1,1.4,1]);O(g,.23,c,-.23,1.8,-.12,[1,1.4,1])}
-else{O(g,.55,a,0,1.75,0,[1,.55,1]);for(let i=0;i<12;i++){const t=i*.524,l=.75+(i%3)*.16;O(g,.14,[a,b,c][i%3],Math.cos(t)*.58,1.82-l/2,Math.sin(t)*.58,[1,l/.28,1])}}
+else{const bloom=(a>>16)>0xd0,V=(x,y,z)=>new THREE.Vector3(x,y,z);Y(g,.085,.12,.9,bark,0,1.4,0);
+O(g,.42,a,0,1.95,0,[1.15,.6,1.15]);O(g,.3,b,.2,2.08,.1,[1,.65,1]);O(g,.28,c,-.22,2.03,-.12,[1,.65,1]);
+for(let i=0;i<22;i++){const t=i*2.39996,R_=.52+(i%4)*.085,L=.85+((i*7)%5)*.14,x=Math.cos(t),z=Math.sin(t);
+ const cv_=new THREE.CatmullRomCurve3([V(x*.12,1.98,z*.12),V(x*R_*.75,2.08,z*R_*.75),V(x*R_,1.78,z*R_),V(x*(R_+.05),1.95-L,z*(R_+.05))]);
+ mesh(g,new THREE.TubeGeometry(cv_,16,.022,5),bloom?bark:c,0,0,0);
+ for(let k=0;k<7;k++){const p=cv_.getPoint(.34+k*.108),col=[a,b,c][(i+k)%3];
+  if(bloom)O(g,.082,col,p.x,p.y,p.z);
+  else{const m=O(g,.11,col,p.x,p.y,p.z,[.32,1,.6]);m.rotation.y=-t;m.rotation.z=(k&1?.35:-.35)}}}}
 return[.95,0,.3]}
+const DH=2.3;
+function deckMake(g,w,d){const t=0xc49a63,p=0x8b5a3c;B(g,w,.12,d,t,0,DH-.06,0);
+for(let i=1;i<Math.round(d/.32);i++)B(g,w-.04,.012,.022,p,0,DH+.004,-d/2+i*d/Math.round(d/.32)).castShadow=false;
+for(const x of[-1,1])for(const z of[-1,1])B(g,.12,DH-.12,.12,p,x*(w/2-.09),(DH-.12)/2,z*(d/2-.09));
+return[0,DH,0]}
 const makers={
 sofa:g=>{const c=0x8f3430;B(g,1.5,.35,.7,c,0,.25,0);B(g,1.5,.75,.22,c,0,.55,-.32);B(g,.2,.55,.7,c,-.82,.35,0);B(g,.2,.55,.7,c,.82,.35,0);for(const x of[-.37,.37])B(g,.7,.14,.58,0xa9443d,x,.49,.04);return[0,.57,.17]},
 basket:g=>{Y(g,.55,.45,.34,0xc49a63,0,.17,0);const t=mesh(g,new THREE.TorusGeometry(.55,.06,8,32),0xa87d4a,0,.35,0);t.rotation.x=Math.PI/2;O(g,.5,0xf3eadb,0,.3,0,[1,.25,1]);return[0,.4,0]},
@@ -368,6 +452,38 @@ piano:g=>{const c=0x3b2b27;B(g,1.35,1.15,.45,c,0,.58,-.1);B(g,1.35,.1,.3,c,0,.68
 clock:g=>{const w=0x5e3525;B(g,.5,1.85,.36,w,0,.93,0);const f=Y(g,.2,.2,.04,0xf7f1e6,0,1.55,.19);f.rotation.x=Math.PI/2;B(g,.025,.15,.02,0x2f2220,0,1.62,.22);B(g,.12,.025,.02,0x2f2220,.05,1.55,.22);B(g,.32,.78,.03,0x3b2b27,0,.78,.18);Y(g,.012,.012,.5,0xb08d57,0,.86,.21);O(g,.1,0xb08d57,0,.58,.22,[1,1,.25]);return[.65,0,.6]},
 tv:g=>{B(g,1.3,.48,.5,0xc49a63,0,.24,0);for(const x of[-.32,.32])B(g,.56,.34,.04,0xa87d4a,x,.24,.25);B(g,1.02,.76,.4,0xd98a7a,0,.88,-.02);B(g,.7,.54,.04,M(0xaed4d6,{emissive:0x8fc0c4,emissiveIntensity:.55}),-.09,.89,.19);for(const y of[1.03,.85])O(g,.055,0xf7f1e6,.39,y,.19);for(const q of[-1,1]){const a=Y(g,.012,.012,.42,0x5e3525,.13*q,1.42,-.02);a.rotation.z=-.55*q}return[.2,0,.95]},
 cactus:g=>{const c=0x6f8f5a;Y(g,.29,.22,.38,0xc77f67,0,.19,0);Y(g,.15,.15,.85,c,0,.78,0);O(g,.15,c,0,1.2,0);for(const[q,y]of[[-1,.72],[1,.9]]){const a=Y(g,.085,.085,.26,c,.24*q,y,0);a.rotation.z=Math.PI/2;Y(g,.085,.085,.34,c,.35*q,y+.17,0);O(g,.085,c,.35*q,y+.34,0);O(g,.085,c,.35*q,y,0)}O(g,.075,0xf2a0ae,0,1.36,0,[1,.7,1]);return[.75,0,.35]},
+...(()=>{const T=(v,cs,bark,deco)=>g=>{const r=tree(g,cs,bark,v);deco?.(g);return r},
+fruit=(c,pts)=>g=>{for(const p of pts)O(g,.11,c,...p)},G=[0x6f8c4d,0x86a15c,0x5f7f4f],BK=0x6d4331;
+return{
+fluffy:T(1,G,BK),fir:T(2,[0x4f7350,0x638a5c,0x3f5f43],BK),poplar:T(3,[0x7f9c52,0x9ab566,0x6b8743],BK),willow:T(4,[0x9dbb6c,0xb3cc84,0x86a558],BK),
+weep:T(4,[0xf2a9bb,0xf9c9d4,0xe58fa5],0x7a4c3c),maple:T(0,[0xd9542f,0xe8803a,0xbb3a2c],BK),ginkgo:T(1,[0xf0c33c,0xf7dc70,0xdfa126],BK),
+apple:T(0,G,BK,fruit(0xd8392f,[[.2,1.3,.58],[-.42,1.2,.43],[.57,1.55,.38],[-.5,1.72,.22],[.45,1.25,-.42],[-.15,1.4,-.6]])),
+mikan:T(0,[0x4f7a45,0x6b9355,0x3f6638],BK,fruit(0xf5982c,[[.1,1.2,.6],[-.5,1.35,.33],[.6,1.62,.35],[-.25,1.78,.22],[.48,1.3,-.4],[-.3,1.25,-.53]])),
+ume:T(1,[0xd9577c,0xec8aa4,0xbf3d63],0x5c3d35),
+birch:T(3,[0xa6bd5e,0xc0d27c,0x8ba548],0xeeeae2,g=>{for(const[y,a]of[[.25,.3],[.5,2.2],[.72,4.3],[.88,1.2]]){const m=B(g,.1,.035,.03,0x3f3a36,Math.sin(a)*.15,y,Math.cos(a)*.15);m.rotation.y=a}}),
+snowtree:T(2,[0x4f7350,0x638a5c,0x3f5f43],BK,g=>{for(let i=0;i<4;i++){const R_=.72-i*.14,f=i==3?.6:.46,h=.75*f;
+ mesh(g,new THREE.ConeGeometry(R_*f+.035,h+.03,16),0xffffff,0,1.05+i*.36+.375-h/2+.02,0);
+ if(i<3){const r=y=>R_*(1.425-y)/.75;mesh(g,new THREE.CylinderGeometry(r(1.04)+.025,r(.87)+.04,.17,16),0xffffff,0,.955+i*.36,0);for(let k=0;k<9;k++){const t=k*.698+i*.4;O(g,.075,0xffffff,Math.cos(t)*(r(.87)+.01),.87+i*.36,Math.sin(t)*(r(.87)+.01),[1,.75,1])}}}}),
+palm:g=>{for(let i=0;i<6;i++)Y(g,.105-i*.006,.125-i*.006,.33,i%2?0xa47b52:0x8f6843,i*i*.009,.16+i*.3,0);
+ for(let i=0;i<7;i++){const q=new THREE.Group();q.position.set(.26,1.85,0);q.rotation.y=i*.898;g.add(q);const m=O(q,.5,i%2?0x5f8a43:0x7ca353,.42,-.08,0,[1,.11,.27]);m.rotation.z=-.38}
+ for(const[x,z]of[[.16,.14],[.38,.1],[.25,-.17]])O(g,.11,0x6d4331,x,1.72,z);return[.95,0,.45]},
+bamboo:g=>{Y(g,.46,.5,.1,0x7a5a3a,0,.05,0);for(const[x,z,h]of[[-.2,.08,2],[.08,-.18,2.3],[.24,.16,1.7],[-.04,.27,1.35]]){Y(g,.06,.07,h,0x86a84f,x,h/2,z);for(let y=.4;y<h;y+=.42)Y(g,.077,.077,.04,0x5f7f35,x,y,z);
+ for(let k=0;k<4;k++){const a=k*1.7+x*5,m=O(g,.24,k%2?0x6f9a3f:0x94b65c,x+Math.cos(a)*.22,h-.08-k*.17,z+Math.sin(a)*.22,[1,.13,.3]);m.rotation.y=-a}}return[.85,0,.55]}}})(),
+deck:g=>deckMake(g,2.7,1.8),
+decks:g=>deckMake(g,1.55,1.35),
+stairs:g=>{const w=0xc49a63,d=0x8b5a3c,n=6,q=1.76/n;for(let i=0;i<n;i++){const h=DH*(i+1)/n,z=.88-q*(i+.5);B(g,.8,h-.07,q,d,0,(h-.07)/2,z);B(g,.86,.07,q+.02,w,0,h-.035,z)}return[0,DH,-.73]},
+rail:g=>{const w=0xf1e3cf;B(g,1.3,.07,.09,w,0,.56,0);B(g,1.3,.06,.08,w,0,.06,0);for(let i=0;i<6;i++)B(g,.07,.54,.07,w,-.58+i*.232,.29,0);return[.6,0,.5]},
+sstairs:g=>{const n=6,q=1.76/n,c=[0xb9b6ae,0xa9a69e];for(let i=0;i<n;i++){const h=DH*(i+1)/n,z=.88-q*(i+.5);B(g,.8,h-.07,q,0x8f8c85,0,(h-.07)/2,z);B(g,.42,.07,q+.02,c[i%2],-.21,h-.035,z);B(g,.41,.07,q+.02,c[(i+1)%2],.22,h-.035,z)}return[0,DH,-.73]},
+cliff:g=>{const w=2.3,d=1.6;B(g,w-.08,DH-.14,d-.08,0x8f8c85,0,(DH-.14)/2,0);B(g,w,.14,d,0xb9b6ae,0,DH-.07,0);
+for(let r=0;r<5;r++)for(let i=0;i<4;i++)for(const z of[-1,1])B(g,.48,.35,.06,(i+r)%2?0xa9a69e:0x9d9a92,-.81+i*.54,.25+r*.42,z*(d/2-.04));
+for(let r=0;r<5;r++)for(let i=0;i<3;i++)for(const x of[-1,1])B(g,.06,.35,.43,(i+r)%2?0x9d9a92:0xa9a69e,x*(w/2-.04),.25+r*.42,-.49+i*.49);
+return[0,DH,0]},
+mound:g=>{const c=0x9a6b47;O(g,1,c,0,0,0,[.95,.72,.95]);for(const[x,y,z,r]of[[.55,.55,.3,.13],[-.45,.58,-.42,.15],[-.62,.45,.5,.1],[.2,.62,-.62,.11]])O(g,r,0x7d5436,x,y,z);
+g.children.forEach(m=>{if(m.geometry.type=='SphereGeometry'&&m.scale.y==.72){m.geometry=new THREE.SphereGeometry(1,28,12,0,6.284,0,Math.PI/2)}});return[0,.72,0]},
+hill:g=>{const c=0x8fb35f;O(g,1,c,0,0,0,[1.15,.58,.95]);
+g.children.forEach(m=>{m.geometry=new THREE.SphereGeometry(1,28,12,0,6.284,0,Math.PI/2)});
+for(const[x,z,f]of[[.6,.35,0xfff3a0],[-.55,.45,0xffb7c9],[-.35,-.55,0xffffff],[.5,-.45,0xffb7c9],[-.8,-.05,0xfff3a0]]){const y=.58*Math.sqrt(Math.max(0,1-(x/1.15)**2-(z/.95)**2));O(g,.085,f,x,y+.04,z,[1,.55,1]);O(g,.035,0xe8a33d,x,y+.09,z)}
+return[0,.58,0]},
 oak:g=>tree(g,[0x6f8c4d,0x86a15c,0x5f7f4f],0x6d4331),
 cherry:g=>tree(g,[0xf2b4c2,0xf8cdd6,0xe99aae],0x7a4c3c),
 flowers:g=>{Y(g,.46,.5,.1,0x7a5a3a,0,.05,0);const cs=[0xf2a0ae,0xf5d26b,0xffffff,0xb9a0d8];for(let i=0;i<9;i++){const a=i*2.4,r=i?.12+i*.033:0,x=Math.cos(a)*r,z=Math.sin(a)*r,h=.28+(i%3)*.08;Y(g,.018,.018,h,0x5f7f4f,x,.1+h/2,z);for(let p=0;p<5;p++)O(g,.065,cs[i%4],x+Math.cos(p*1.257)*.075,.12+h,z+Math.sin(p*1.257)*.075,[1,.5,1]);O(g,.045,0xe9a93b,x,.14+h,z)}return[.8,0,.2]},
@@ -377,15 +493,31 @@ rock:g=>{O(g,.62,0xa9a397,0,.12,0,[1,.75,.9]);O(g,.25,0x86a15c,-.3,.42,-.25,[1,.
 stump:g=>{Y(g,.53,.6,.5,0x7a5238,0,.25,0);Y(g,.51,.51,.03,0xd9b88c,0,.515,0);return[0,.53,0]},
 bush:g=>{O(g,.45,0x6f8c4d,0,.3,0,[1,.85,1]);O(g,.32,0x86a15c,.3,.25,.2);O(g,.3,0x5f7f4f,-.3,.23,.15);for(let i=0;i<7;i++){const a=i*.9;O(g,.055,0xc7453b,Math.cos(a)*.38,.42+(i%3)*.09,Math.sin(a)*.38)}return[.95,0,.2]}
 };
-const FP={sofa:[.93,.45,-.04],basket:[.58,.58,0],tree:[.6,.6,0],books:[.51,.22,0],lamp:[.38,.38,0],kotatsu:[.73,.53,0],bed:[.85,.48,-.06],tower:[.54,.54,0],plant:[.46,.46,0],table:[.6,.6,0],cushion:[.58,.58,0],stool:[.52,.52,0],oak:[.55,.55,0],cherry:[.55,.55,0],flowers:[.5,.5,0],mushroom:[.5,.45,0],pond:[.95,.95,0],rock:[.62,.57,0],stump:[.6,.6,0],bush:[.6,.52,0],armchair:[.82,.48,-.05],beanbag:[.61,.61,0],bench:[.75,.36,-.04],hammock:[.97,.42,0],desk:[.69,.36,0],dresser:[.59,.32,.03],cupboard:[.52,.29,.04],carton:[.84,.43,0],tent:[.7,.7,0],yarn:[.42,.43,-.05],doghouse:[.62,.55,0],fireplace:[.77,.36,.04],piano:[.69,.37,.03],clock:[.27,.22,.02],tv:[.67,.28,0],cactus:[.45,.31,0]};
+const FP={sstairs:[.43,.89,0],cliff:[1.15,.8,0],mound:[.95,.95,0],hill:[1.15,.95,0],deck:[1.35,.9,0],decks:[.775,.675,0],stairs:[.43,.89,0],rail:[.66,.1,0],sofa:[.93,.45,-.04],basket:[.58,.58,0],tree:[.6,.6,0],books:[.51,.22,0],lamp:[.38,.38,0],kotatsu:[.73,.53,0],bed:[.85,.48,-.06],tower:[.54,.54,0],plant:[.46,.46,0],table:[.6,.6,0],cushion:[.58,.58,0],stool:[.52,.52,0],oak:[.55,.55,0],fluffy:[.55,.55,0],fir:[.55,.55,0],poplar:[.5,.5,0],willow:[.65,.65,0],weep:[.65,.65,0],maple:[.55,.55,0],ginkgo:[.55,.55,0],apple:[.55,.55,0],mikan:[.55,.55,0],ume:[.55,.55,0],birch:[.5,.5,0],snowtree:[.55,.55,0],palm:[.5,.5,0],bamboo:[.5,.5,0],cherry:[.55,.55,0],flowers:[.5,.5,0],mushroom:[.5,.45,0],pond:[.95,.95,0],rock:[.62,.57,0],stump:[.6,.6,0],bush:[.6,.52,0],armchair:[.82,.48,-.05],beanbag:[.61,.61,0],bench:[.75,.36,-.04],hammock:[.97,.42,0],desk:[.69,.36,0],dresser:[.59,.32,.03],cupboard:[.52,.29,.04],carton:[.84,.43,0],tent:[.7,.7,0],yarn:[.42,.43,-.05],doghouse:[.62,.55,0],fireplace:[.77,.36,.04],piano:[.69,.37,.03],clock:[.27,.22,.02],tv:[.67,.28,0],cactus:[.45,.31,0]};
 function box(it,x=it.position.x,z=it.position.z,r=it.rotation.y){const k_=it.scale.x,[hx,hz,cz]=FP[it.userData.key].map(q=>q*k_),c=Math.cos(r),n=Math.sin(r);return{x:x+n*cz,z:z+c*cz,hx,hz,c,n}}
 function hit(a,b){for(const[x,z]of[[a.c,-a.n],[a.n,a.c],[b.c,-b.n],[b.n,b.c]]){const e=q=>q.hx*Math.abs(q.c*x-q.n*z)+q.hz*Math.abs(q.n*x+q.c*z);if(Math.abs((a.x-b.x)*x+(a.z-b.z)*z)>e(a)+e(b))return false}return true}
-function fits(it,x,z,r=it.rotation.y){const b=box(it,x,z,r);
-for(const i of[-1,1])for(const j of[-1,1])if(Math.hypot(b.x+b.c*b.hx*i+b.n*b.hz*j,b.z-b.n*b.hx*i+b.c*b.hz*j)>2.65)return false;
-return Object.values(items).every(o=>o===it||!o.visible||!hit(b,box(o)))}
-function settle(it,x,z){for(let d=0;d<4.5;d+=.08)for(let k=0,m=d?24:1;k<m;k++){const a=k/m*6.283,px=x+Math.cos(a)*d,pz=z+Math.sin(a)*d;if(fits(it,px,pz)){it.position.set(px,FY,pz);return true}}return false}
+const isDeck=o=>['deck','decks','cliff'].includes(o.userData.key),isStair=o=>o.userData.key=='stairs'||o.userData.key=='sstairs';
+const under=(o,d)=>d.userData.key!='cliff'&&!isDeck(o)&&o.userData.h*o.scale.x<(DH-.12)*d.scale.x;
+function deckOf(it){const d=it.userData.on&&items[it.userData.on];return d&&d.visible?d:null}
+function fits(it,x,z,r=it.rotation.y,D=deckOf(it)){const b=box(it,x,z,r),q=D&&box(D);
+for(const i of[-1,1])for(const j of[-1,1]){const cx=b.x+b.c*b.hx*i+b.n*b.hz*j,cz=b.z-b.n*b.hx*i+b.c*b.hz*j;
+ if(D){const dx=cx-q.x,dz=cz-q.z;if(Math.abs(q.c*dx-q.n*dz)>q.hx+.1||Math.abs(q.n*dx+q.c*dz)>q.hz+.1)return false}
+ else if(Math.hypot(cx,cz)>2.65)return false}
+return Object.values(items).every(o=>{if(o===it||!o.visible||deckOf(o)!==D)return true;
+ if(!D&&(isDeck(o)&&under(it,o)||isDeck(it)&&under(o,it)))return true;
+ return !hit(b,box(o))})}
+const levelY=D=>FY+(D?DH*D.scale.x:0);
+function settle(it,x,z){const D=deckOf(it);for(let d=0;d<4.5;d+=.08)for(let k=0,m=d?24:1;k<m;k++){const a=k/m*6.283,px=x+Math.cos(a)*d,pz=z+Math.sin(a)*d;if(fits(it,px,pz)){it.position.set(px,levelY(D),pz);return true}}return false}
+function riders(d,fn){const list=Object.values(items).filter(o=>o.visible&&o.userData.on==d.userData.id),r0=d.rotation.y,k0=d.scale.x,
+ loc=list.map(o=>{const dx=o.position.x-d.position.x,dz=o.position.z-d.position.z,c=Math.cos(r0),n=Math.sin(r0);return[(c*dx-n*dz)/k0,(n*dx+c*dz)/k0]});
+ const out=fn(),r=d.rotation.y,k=d.scale.x,c=Math.cos(r),n=Math.sin(r);
+ list.forEach((o,i)=>{const[u,v]=loc[i];o.position.set(d.position.x+(c*u+n*v)*k,levelY(d),d.position.z+(-n*u+c*v)*k);o.rotation.y+=r-r0});return out}
+function goUp(it){const ds=Object.values(items).filter(o=>o.visible&&isDeck(o)).sort((a,b)=>a.position.distanceTo(it.position)-b.position.distanceTo(it.position)),p=it.position.clone();
+for(const d of ds){it.userData.on=d.userData.id;if(settle(it,d.position.x,d.position.z))return true}
+it.userData.on=null;it.position.copy(p);return false}
+function goDown(it){const o=it.userData.on,p=it.position.clone();it.userData.on=null;if(settle(it,p.x,p.z))return true;it.userData.on=o;it.position.copy(p);return false}
 function free(x,z){if(Math.hypot(x,z)>2.3)return false;
-return Object.values(items).every(o=>{if(!o.visible)return true;const b=box(o),dx=x-b.x,dz=z-b.z;return Math.hypot(Math.max(0,Math.abs(b.c*dx-b.n*dz)-b.hx),Math.max(0,Math.abs(b.n*dx+b.c*dz)-b.hz))>.3})}
+return Object.values(items).every(o=>{if(!o.visible||isDeck(o)&&o.userData.key!='cliff'||deckOf(o))return true;const b=box(o),dx=x-b.x,dz=z-b.z;return Math.hypot(Math.max(0,Math.abs(b.c*dx-b.n*dz)-b.hx),Math.max(0,Math.abs(b.n*dx+b.c*dz)-b.hz))>.3})}
 const G=.1,GN=49,gx=i=>(i-24)*G;
 function route(from,goal){const ok=new Uint8Array(GN*GN);for(let i=0;i<GN;i++)for(let j=0;j<GN;j++)ok[i*GN+j]=free(gx(i),gx(j));
 let s0=-1,best=1e9;for(let n=0;n<GN*GN;n++)if(ok[n]){const d=Math.hypot(gx(n/GN|0)-from.x,gx(n%GN)-from.z);if(d<best){best=d;s0=n}}
@@ -398,12 +530,12 @@ const clear=(a,b)=>{const k=Math.ceil(a.distanceTo(b)/.04);for(let t=0;t<=k;t++)
 const out=[raw[0]];for(let i=0;i<raw.length-1;){let j=raw.length-1;while(j>i+1&&!clear(raw[i],raw[j]))j--;out.push(raw[j]);i=j}
 return out}
 const SIZES=[.7,.85,1,1.2,1.4],SIZEN=['すごく小さめ','小さめ','ふつう','大きめ','すごく大きめ'],size=(g,v)=>g.scale.setScalar(SIZES.includes(v)?v:1);
-const PARTS={sofa:[[0x8f3430,'本体'],[0xa9443d,'座るところ']],basket:[[0xc49a63,'かご'],[0xa87d4a,'ふち'],[0xf3eadb,'クッション']],tree:[[0xb48a57,'鉢'],[0x4e6b46,'葉っぱ'],[0xc7453b,'かざり1'],[0xf0d9a0,'かざり2'],[0xe9e2d4,'かざり3'],[0xffd56b,'星']],books:[[0x5e3525,'棚'],[0xb3473d,'本1'],[0x6f8f7a,'本2'],[0xd9a54e,'本3'],[0x4f648c,'本4'],[0xc77f67,'本5'],[0xe3d6b8,'本6']],lamp:[[0x5e3525,'あし'],[0xf5e3bd,'かさ']],kotatsu:[[0xc98474,'ふとん'],[0xf1e3cf,'ふとんの上'],[0x8b5a3c,'天板'],[0xf29b38,'みかん']],bed:[[0x5e3525,'フレーム'],[0xf7f1e6,'シーツ'],[0x93a17f,'かけぶとん'],[0xffffff,'まくら']],tower:[[0xe8d9c2,'土台'],[0xc49a63,'柱'],[0x93a17f,'てっぺん'],[0xc7453b,'ボール'],[0x5e3525,'ひも']],plant:[[0xc77f67,'鉢'],[0x6d4331,'幹'],[0x7c9a64,'葉っぱ1'],[0x5f7f4f,'葉っぱ2']],table:[[0xc49a63,'テーブル'],[0xf7f1e6,'ポット'],[0x9d3b36,'カップ']],cushion:[[0xd9a54e,'本体'],[0x9d3b36,'ボタン']],stool:[[0x8fa082,'座るところ'],[0x5e3525,'あし']],armchair:[[0x6f8f7a,'本体'],[0x8eab96,'座るところ']],beanbag:[[0xd98a7a,'本体'],[0xe8a294,'上']],bench:[[0xc49a63,'板'],[0x5e3525,'あし']],hammock:[[0x8b5a3c,'木'],[0xe8d9c2,'ひも'],[0xf1e3cf,'布'],[0x93a17f,'まくら']],desk:[[0x8b5a3c,'つくえ'],[0xb3473d,'本1'],[0x4f648c,'本2'],[0xf7f1e6,'カップ']],dresser:[[0x5e3525,'本体'],[0xc49a63,'ひきだし'],[0xb08d57,'取っ手']],cupboard:[[0x8fa082,'本体'],[0x5e3525,'中'],[0xf7f1e6,'カップ1'],[0xd98a7a,'カップ2'],[0xf5d26b,'カップ3'],[0xa3b397,'とびら'],[0xb08d57,'取っ手']],carton:[[0xb78a57,'底'],[0xc99f6c,'まわり']],tent:[[0xf1e3cf,'布'],[0x6d4331,'入口'],[0x8b5a3c,'ポール'],[0xc7453b,'はた']],yarn:[[0xd98a7a,'毛糸1'],[0xbb7769,'毛糸1の線'],[0x93a17f,'毛糸2'],[0x7e8b6d,'毛糸2の線'],[0xf5d26b,'毛糸3'],[0xd4b55c,'毛糸3の線']],doghouse:[[0xf1e3cf,'壁'],[0x9d3b36,'屋根'],[0x4e332a,'入口']],fireplace:[[0xb9705c,'れんが'],[0x5e3525,'台'],[0x2f2220,'中'],[0xff8a2e,'火'],[0xffb52e,'火のまんなか'],[0x6d4331,'まき'],[0x93a17f,'花びん'],[0x5f7f4f,'葉っぱ']],piano:[[0x3b2b27,'本体'],[0xfffaf2,'白鍵'],[0x1f1a19,'黒鍵'],[0xf1e3cf,'楽譜']],clock:[[0x5e3525,'本体'],[0xf7f1e6,'文字盤'],[0x2f2220,'針'],[0x3b2b27,'窓'],[0xb08d57,'ふりこ']],tv:[[0xc49a63,'台'],[0xa87d4a,'台のとびら'],[0xd98a7a,'テレビ'],[0xaed4d6,'画面'],[0xf7f1e6,'ボタン'],[0x5e3525,'アンテナ']],cactus:[[0xc77f67,'鉢'],[0x6f8f5a,'サボテン'],[0xf2a0ae,'花']],oak:[[0x6d4331,'幹'],[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3']],cherry:[[0x7a4c3c,'幹'],[0xf2b4c2,'花1'],[0xf8cdd6,'花2'],[0xe99aae,'花3']],flowers:[[0x7a5a3a,'土'],[0x5f7f4f,'くき'],[0xf2a0ae,'花1'],[0xe9a93b,'まんなか'],[0xf5d26b,'花2'],[0xffffff,'花3'],[0xb9a0d8,'花4']],mushroom:[[0xf4ead8,'じく'],[0xc7453b,'かさ'],[0xfff8ea,'水玉']],pond:[[0x8fc0c4,'水'],[0x9f988c,'石1'],[0xb9b2a6,'石2'],[0x5f7f4f,'はすの葉'],[0xf2a0ae,'はすの花']],rock:[[0xa9a397,'石'],[0x86a15c,'こけ']],stump:[[0x7a5238,'木の皮'],[0xd9b88c,'切り口']],bush:[[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3'],[0xc7453b,'実']]};
-Object.assign(PARTS,{fl_room:[[0x6d4331,'板'],[0x533022,'線'],[0x9d3b36,'ラグ']],fl_nature:[[0x8aa365,'地面'],[0x6f8c4d,'草1'],[0xa3b97a,'草2']],fl_tatami:[[0xc9c58b,'畳'],[0xb5af74,'目'],[0x4f6347,'へり']],fl_white:[[0xe9dccb,'板'],[0xcab8a0,'線']],fl_tile:[[0xf6eee3,'タイル1'],[0xa9b9a0,'タイル2']],fl_stone:[[0x8f8b86,'すきま'],[0xb9b4ac,'石1'],[0xa9a49c,'石2'],[0xc8c2b8,'石3']],fl_sand:[[0xead9b2,'砂'],[0xd3bd90,'つぶ1'],[0xf7ecd2,'つぶ2'],[0xf2b8b0,'貝1'],[0xfff6ec,'貝2'],[0xb9d6d8,'貝3']],fl_snow:[[0xf3f6f8,'地面'],[0xffffff,'ふちの雪'],[0x8eaac6,'足あと'],[0x9fd0ea,'きらきら']],fl_field:[[0x9db474,'地面'],[0xf4a9b8,'花1'],[0xfff3a8,'花2'],[0xffffff,'花3'],[0xc9b2e6,'花4'],[0xf0b84a,'花のまんなか']],fl_cloud:[[0xe4e3f1,'土台'],[0xffffff,'雲1'],[0xf8eef6,'雲2'],[0xeef2fb,'雲3']]});
+const PARTS={sstairs:[[0xb9b6ae,'石1'],[0xa9a69e,'石2'],[0x8f8c85,'よこ']],cliff:[[0xb9b6ae,'上'],[0x8f8c85,'すきま'],[0xa9a69e,'石1'],[0x9d9a92,'石2']],mound:[[0x9a6b47,'土'],[0x7d5436,'かたまり']],hill:[[0x8fb35f,'草'],[0xfff3a0,'黄色い花'],[0xffb7c9,'ピンクの花'],[0xffffff,'白い花']],deck:[[0xc49a63,'板'],[0x8b5a3c,'柱']],decks:[[0xc49a63,'板'],[0x8b5a3c,'柱']],stairs:[[0xc49a63,'ふむところ'],[0x8b5a3c,'よこ']],rail:[[0xf1e3cf,'手すり']],fluffy:[[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3'],[0x6d4331,'幹']],fir:[[0x4f7350,'葉っぱ1'],[0x638a5c,'葉っぱ2'],[0x3f5f43,'葉っぱ3'],[0x6d4331,'幹']],poplar:[[0x7f9c52,'葉っぱ1'],[0x9ab566,'葉っぱ2'],[0x6b8743,'葉っぱ3'],[0x6d4331,'幹']],willow:[[0x9dbb6c,'葉っぱ1'],[0xb3cc84,'葉っぱ2'],[0x86a558,'葉っぱ3'],[0x6d4331,'幹']],weep:[[0xf2a9bb,'葉っぱ1'],[0xf9c9d4,'葉っぱ2'],[0xe58fa5,'葉っぱ3'],[0x7a4c3c,'幹']],maple:[[0xd9542f,'葉っぱ1'],[0xe8803a,'葉っぱ2'],[0xbb3a2c,'葉っぱ3'],[0x6d4331,'幹']],ginkgo:[[0xf0c33c,'葉っぱ1'],[0xf7dc70,'葉っぱ2'],[0xdfa126,'葉っぱ3'],[0x6d4331,'幹']],apple:[[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3'],[0x6d4331,'幹'],[0xd8392f,'実']],mikan:[[0x4f7a45,'葉っぱ1'],[0x6b9355,'葉っぱ2'],[0x3f6638,'葉っぱ3'],[0x6d4331,'幹'],[0xf5982c,'実']],ume:[[0xd9577c,'葉っぱ1'],[0xec8aa4,'葉っぱ2'],[0xbf3d63,'葉っぱ3'],[0x5c3d35,'幹']],birch:[[0xa6bd5e,'葉っぱ1'],[0xc0d27c,'葉っぱ2'],[0x8ba548,'葉っぱ3'],[0xeeeae2,'幹'],[0x3f3a36,'もよう']],snowtree:[[0x4f7350,'葉っぱ1'],[0x638a5c,'葉っぱ2'],[0x3f5f43,'葉っぱ3'],[0x6d4331,'幹'],[0xffffff,'雪']],palm:[[0x5f8a43,'葉っぱ1'],[0x7ca353,'葉っぱ2'],[0xa47b52,'幹1'],[0x8f6843,'幹2'],[0x6d4331,'実']],bamboo:[[0x7a5a3a,'土'],[0x86a84f,'竹'],[0x5f7f35,'節'],[0x6f9a3f,'葉っぱ1'],[0x94b65c,'葉っぱ2']],sofa:[[0x8f3430,'本体'],[0xa9443d,'座るところ']],basket:[[0xc49a63,'かご'],[0xa87d4a,'ふち'],[0xf3eadb,'クッション']],tree:[[0xb48a57,'鉢'],[0x4e6b46,'葉っぱ'],[0xc7453b,'かざり1'],[0xf0d9a0,'かざり2'],[0xe9e2d4,'かざり3'],[0xffd56b,'星']],books:[[0x5e3525,'棚'],[0xb3473d,'本1'],[0x6f8f7a,'本2'],[0xd9a54e,'本3'],[0x4f648c,'本4'],[0xc77f67,'本5'],[0xe3d6b8,'本6']],lamp:[[0x5e3525,'あし'],[0xf5e3bd,'かさ']],kotatsu:[[0xc98474,'ふとん'],[0xf1e3cf,'ふとんの上'],[0x8b5a3c,'天板'],[0xf29b38,'みかん']],bed:[[0x5e3525,'フレーム'],[0xf7f1e6,'シーツ'],[0x93a17f,'かけぶとん'],[0xffffff,'まくら']],tower:[[0xe8d9c2,'土台'],[0xc49a63,'柱'],[0x93a17f,'てっぺん'],[0xc7453b,'ボール'],[0x5e3525,'ひも']],plant:[[0xc77f67,'鉢'],[0x6d4331,'幹'],[0x7c9a64,'葉っぱ1'],[0x5f7f4f,'葉っぱ2']],table:[[0xc49a63,'テーブル'],[0xf7f1e6,'ポット'],[0x9d3b36,'カップ']],cushion:[[0xd9a54e,'本体'],[0x9d3b36,'ボタン']],stool:[[0x8fa082,'座るところ'],[0x5e3525,'あし']],armchair:[[0x6f8f7a,'本体'],[0x8eab96,'座るところ']],beanbag:[[0xd98a7a,'本体'],[0xe8a294,'上']],bench:[[0xc49a63,'板'],[0x5e3525,'あし']],hammock:[[0x8b5a3c,'木'],[0xe8d9c2,'ひも'],[0xf1e3cf,'布'],[0x93a17f,'まくら']],desk:[[0x8b5a3c,'つくえ'],[0xb3473d,'本1'],[0x4f648c,'本2'],[0xf7f1e6,'カップ']],dresser:[[0x5e3525,'本体'],[0xc49a63,'ひきだし'],[0xb08d57,'取っ手']],cupboard:[[0x8fa082,'本体'],[0x5e3525,'中'],[0xf7f1e6,'カップ1'],[0xd98a7a,'カップ2'],[0xf5d26b,'カップ3'],[0xa3b397,'とびら'],[0xb08d57,'取っ手']],carton:[[0xb78a57,'底'],[0xc99f6c,'まわり']],tent:[[0xf1e3cf,'布'],[0x6d4331,'入口'],[0x8b5a3c,'ポール'],[0xc7453b,'はた']],yarn:[[0xd98a7a,'毛糸1'],[0xbb7769,'毛糸1の線'],[0x93a17f,'毛糸2'],[0x7e8b6d,'毛糸2の線'],[0xf5d26b,'毛糸3'],[0xd4b55c,'毛糸3の線']],doghouse:[[0xf1e3cf,'壁'],[0x9d3b36,'屋根'],[0x4e332a,'入口']],fireplace:[[0xb9705c,'れんが'],[0x5e3525,'台'],[0x2f2220,'中'],[0xff8a2e,'火'],[0xffb52e,'火のまんなか'],[0x6d4331,'まき'],[0x93a17f,'花びん'],[0x5f7f4f,'葉っぱ']],piano:[[0x3b2b27,'本体'],[0xfffaf2,'白鍵'],[0x1f1a19,'黒鍵'],[0xf1e3cf,'楽譜']],clock:[[0x5e3525,'本体'],[0xf7f1e6,'文字盤'],[0x2f2220,'針'],[0x3b2b27,'窓'],[0xb08d57,'ふりこ']],tv:[[0xc49a63,'台'],[0xa87d4a,'台のとびら'],[0xd98a7a,'テレビ'],[0xaed4d6,'画面'],[0xf7f1e6,'ボタン'],[0x5e3525,'アンテナ']],cactus:[[0xc77f67,'鉢'],[0x6f8f5a,'サボテン'],[0xf2a0ae,'花']],oak:[[0x6d4331,'幹'],[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3']],cherry:[[0x7a4c3c,'幹'],[0xf2b4c2,'花1'],[0xf8cdd6,'花2'],[0xe99aae,'花3']],flowers:[[0x7a5a3a,'土'],[0x5f7f4f,'くき'],[0xf2a0ae,'花1'],[0xe9a93b,'まんなか'],[0xf5d26b,'花2'],[0xffffff,'花3'],[0xb9a0d8,'花4']],mushroom:[[0xf4ead8,'じく'],[0xc7453b,'かさ'],[0xfff8ea,'水玉']],pond:[[0x8fc0c4,'水'],[0x9f988c,'石1'],[0xb9b2a6,'石2'],[0x5f7f4f,'はすの葉'],[0xf2a0ae,'はすの花']],rock:[[0xa9a397,'石'],[0x86a15c,'こけ']],stump:[[0x7a5238,'木の皮'],[0xd9b88c,'切り口']],bush:[[0x6f8c4d,'葉っぱ1'],[0x86a15c,'葉っぱ2'],[0x5f7f4f,'葉っぱ3'],[0xc7453b,'実']]};
+Object.assign(PARTS,{fl_sea:[[0x7fc3d3,'水'],[0x63adc3,'深いところ'],[0xbfe6ea,'波'],[0xffffff,'あわ'],[0xf29b6b,'おさかな']],fl_room:[[0x6d4331,'板'],[0x533022,'線']],fl_nature:[[0x8aa365,'地面'],[0x6f8c4d,'草1'],[0xa3b97a,'草2']],fl_tatami:[[0xc9c58b,'畳'],[0xb5af74,'目'],[0x4f6347,'へり']],fl_white:[[0xe9dccb,'板'],[0xcab8a0,'線']],fl_tile:[[0xf6eee3,'タイル1'],[0xa9b9a0,'タイル2']],fl_stone:[[0x8f8b86,'すきま'],[0xb9b4ac,'石1'],[0xa9a49c,'石2'],[0xc8c2b8,'石3']],fl_sand:[[0xead9b2,'砂'],[0xd3bd90,'つぶ1'],[0xf7ecd2,'つぶ2'],[0xf2b8b0,'貝1'],[0xfff6ec,'貝2'],[0xb9d6d8,'貝3']],fl_snow:[[0xf3f6f8,'地面'],[0xffffff,'ふちの雪'],[0x8eaac6,'足あと'],[0x9fd0ea,'きらきら']],fl_field:[[0x9db474,'地面'],[0xf4a9b8,'花1'],[0xfff3a8,'花2'],[0xffffff,'花3'],[0xc9b2e6,'花4'],[0xf0b84a,'花のまんなか']],fl_cloud:[[0xe4e3f1,'土台'],[0xffffff,'雲1'],[0xf8eef6,'雲2'],[0xeef2fb,'雲3']]});
 function tint(g){const c=g.userData.col||{};g.traverse(o=>{if(!o.isMesh)return;const m=o.material,u=o.userData;if(u.o==null){u.o=m.color.getHex();u.e=m.emissive?.getHex()||0}
 const n=c[u.o]??u.o;m.color.set(n);if(u.e)m.emissive.set(c[u.o]??u.e)})}
 const okCol=o=>{const r={};if(o&&typeof o=='object')for(const k in o)if(Number.isInteger(o[k])&&o[k]>=0&&o[k]<=0xffffff)r[k]=o[k];return r};
-const items={},DEFS={nature:[['oak','🌳','木',-1.3,-1.1,0],['cherry','🌸','桜の木',1.25,-1.3,0],['flowers','🌼','お花',1.55,.75,0],['mushroom','🍄','きのこ',-1.65,.6,0],['pond','💧','池',0,0,0,1],['rock','🪨','石',0,0,0,1],['stump','🪵','切り株',-.3,1.65,0],['bush','🌿','しげみ',0,0,0,1]],room:[['sofa','🛋️','ソファ',-.8,-1.2,.45],['basket','🧺','かご',1.35,.75,0],['tree','🎄','ツリー',.85,-1.55,0],['books','📚','本棚',-1.75,.35,1.35],['lamp','💡','ランプ',-.85,1.5,0],['kotatsu','🍊','こたつ',0,0,0,1],['bed','🛏️','ベッド',0,0,0,1],['tower','🐾','タワー',0,0,0,1],['plant','🪴','植物',0,0,0,1],['table','🫖','テーブル',0,0,0,1],['cushion','🟡','クッション',0,0,0,1],['stool','🪑','スツール',0,0,0,1],['armchair','🛋️','ひじかけいす',0,0,0,1],['beanbag','🫘','ビーズクッション',0,0,0,1],['bench','🪑','ベンチ',0,0,0,1],['hammock','🌙','ハンモック',0,0,0,1],['desk','📝','つくえ',0,0,0,1],['dresser','🗄️','たんす',0,0,0,1],['cupboard','🍽️','食器棚',0,0,0,1],['carton','📦','ダンボール',0,0,0,1],['tent','⛺','テント',0,0,0,1],['yarn','🧶','毛糸玉',0,0,0,1],['doghouse','🏠','犬小屋',0,0,0,1],['fireplace','🔥','だんろ',0,0,0,1],['piano','🎹','ピアノ',0,0,0,1],['clock','🕰️','柱時計',0,0,0,1],['tv','📺','テレビ',0,0,0,1],['cactus','🌵','サボテン',0,0,0,1]]};;
+const items={},DEFS={nature:[['oak','🌳','まるい木',-1.3,-1.1,0],['cherry','🌸','桜の木',1.25,-1.3,0],['fluffy','🌳','もこもこの木',0,0,0,1],['fir','🌲','もみの木',0,0,0,1],['poplar','🌳','ポプラ',0,0,0,1],['willow','🌿','やなぎ',0,0,0,1],['weep','🌸','しだれ桜',0,0,0,1],['maple','🍁','もみじ',0,0,0,1],['ginkgo','🍂','いちょう',0,0,0,1],['apple','🍎','りんごの木',0,0,0,1],['mikan','🍊','みかんの木',0,0,0,1],['ume','🌺','梅の木',0,0,0,1],['birch','🌳','白樺',0,0,0,1],['snowtree','❄️','雪の木',0,0,0,1],['palm','🌴','ヤシの木',0,0,0,1],['bamboo','🎋','竹',0,0,0,1],['deck','🟫','2階の板',0,0,0,1],['decks','🟫','2階の板（小）',0,0,0,1],['stairs','🪜','階段',0,0,0,1],['rail','🚧','手すり',0,0,0,1],['sstairs','🪨','石の階段',0,0,0,1],['cliff','🪨','石の高台',0,0,0,1],['mound','🟤','土の山',0,0,0,1],['hill','🌱','草の丘',0,0,0,1],['flowers','🌼','お花',1.55,.75,0],['mushroom','🍄','きのこ',-1.65,.6,0],['pond','💧','池',0,0,0,1],['rock','🪨','石',0,0,0,1],['stump','🪵','切り株',-.3,1.65,0],['bush','🌿','しげみ',0,0,0,1]],room:[['sofa','🛋️','ソファ',-.8,-1.2,.45],['basket','🧺','かご',1.35,.75,0],['tree','🎄','ツリー',.85,-1.55,0],['books','📚','本棚',-1.75,.35,1.35],['lamp','💡','ランプ',-.85,1.5,0],['kotatsu','🍊','こたつ',0,0,0,1],['bed','🛏️','ベッド',0,0,0,1],['tower','🐾','タワー',0,0,0,1],['plant','🪴','植物',0,0,0,1],['table','🫖','テーブル',0,0,0,1],['cushion','🟡','クッション',0,0,0,1],['stool','🪑','スツール',0,0,0,1],['armchair','🛋️','ひじかけいす',0,0,0,1],['beanbag','🫘','ビーズクッション',0,0,0,1],['bench','🪑','ベンチ',0,0,0,1],['hammock','🌙','ハンモック',0,0,0,1],['desk','📝','つくえ',0,0,0,1],['dresser','🗄️','たんす',0,0,0,1],['cupboard','🍽️','食器棚',0,0,0,1],['carton','📦','ダンボール',0,0,0,1],['tent','⛺','テント',0,0,0,1],['yarn','🧶','毛糸玉',0,0,0,1],['doghouse','🏠','犬小屋',0,0,0,1],['fireplace','🔥','だんろ',0,0,0,1],['piano','🎹','ピアノ',0,0,0,1],['clock','🕰️','柱時計',0,0,0,1],['tv','📺','テレビ',0,0,0,1],['cactus','🌵','サボテン',0,0,0,1]]};;
 let sel=null,saved={},world='room';const mem={};
 try{const w=localStorage.getItem('nekojar1world');if(Object.hasOwn(FLOORS,w))world=w}catch(e){}
 const KEY={all:'nekojar1all'};
@@ -427,12 +559,12 @@ try{if(!localStorage.getItem('nekojar1merged')){
  localStorage.setItem('nekojar1list',JSON.stringify({...L,jars:out}));
  localStorage.setItem('nekojar1merged','1');
 }}catch(e){}
-const save=()=>{saveFc();try{const o={};for(const k in items)o[k]=[items[k].position.x,items[k].position.z,items[k].visible,items[k].rotation.y,items[k].userData.v,items[k].scale.x,items[k].userData.col];mem.all=o;localStorage.setItem(KEY.all,JSON.stringify(o))}catch(e){}};
-function make(id,v){const k=id.split('#')[0],g=new THREE.Group();g.userData.v=v=Number.isInteger(v)&&TREES[v]?v:0;const spot=makers[k](g);
+const save=()=>{saveFc();try{const o={};for(const k in items)o[k]=[items[k].position.x,items[k].position.z,items[k].visible,items[k].rotation.y,items[k].userData.v,items[k].scale.x,items[k].userData.col,items[k].userData.on];mem.all=o;localStorage.setItem(KEY.all,JSON.stringify(o))}catch(e){}};
+function make(id,v){const k=id.split('#')[0],g=new THREE.Group();g.userData.v=v=Number.isInteger(v)&&TREES[v]?v:0;const spot=makers[k](g),h=new THREE.Box3().setFromObject(g).max.y;
 if(k=='lamp'&&Object.values(items).filter(o=>o.userData.key=='lamp').length>=4)g.children.filter(c=>c.isLight).forEach(c=>g.remove(c));
-g.userData={key:k,id,spot,v,col:{}};tint(g);g.visible=false;g.position.y=FY;jar.add(g);items[id]=g;return g}
+g.userData={key:k,id,spot,v,h,on:null,col:{}};tint(g);g.visible=false;g.position.y=FY;jar.add(g);items[id]=g;return g}
 function drop(it){jar.remove(it);it.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.dispose()}});delete items[it.userData.id]}
-const CATS={all:[['どうぶつ',['a:cat','a:dog','a:rabbit','a:bear','a:panda','a:penguin']],['くつろぐ',['sofa','armchair','bed','bench','hammock','cushion','beanbag','stool']],['テーブル・収納',['kotatsu','table','desk','books','dresser','cupboard']],['ペット用',['basket','tower','carton','tent','doghouse','yarn']],['かざり',['tree','lamp','plant','cactus','fireplace','piano','clock','tv']],['木',['oak','cherry','stump']],['お花・きのこ',['flowers','bush','mushroom']],['水と石',['pond','rock']]]};
+const CATS={all:[['どうぶつ',['a:cat','a:dog','a:rabbit','a:bear','a:panda','a:penguin']],['くつろぐ',['sofa','armchair','bed','bench','hammock','cushion','beanbag','stool']],['テーブル・収納',['kotatsu','table','desk','books','dresser','cupboard']],['2階',['deck','decks','stairs','rail']],['地形',['mound','hill','sstairs','cliff']],['ペット用',['basket','tower','carton','tent','doghouse','yarn']],['かざり',['tree','lamp','plant','cactus','fireplace','piano','clock','tv']],['木',['oak','fluffy','fir','poplar','birch','willow','cherry','weep','ume','maple','ginkgo','apple','mikan','palm','bamboo','snowtree','stump']],['お花・きのこ',['flowers','bush','mushroom']],['水と石',['pond','rock']]]};
 const catSel={all:1},pics={};
 function makePics(extra=[]){const keys=[...Object.keys(makers),...Object.keys(PETS).map(k=>'a:'+k),...extra].filter(k=>!pics[k]);if(!keys.length)return;
 let r=null;const keepStyle=uStyle.value;uStyle.value=0;
@@ -453,10 +585,11 @@ for(const[k,e,n,x,z,r,off]of DEFS.all){const s=saved[k],g=make(k,s?.[4]);g.posit
 const b=document.createElement('button');b.innerHTML=(pics[k]?'<img alt="" src="'+pics[k]+'">':e)+'<small>'+n+'</small><i></i>';b.dataset.k=k;
 b.onclick=()=>{let it=Object.values(items).find(o=>o.userData.key==k&&!o.visible),fresh=!it;
  if(fresh){if(Object.keys(items).length>=90){say('家具がいっぱいです');return}let i=2;while(items[k+'#'+i])i++;it=make(k+'#'+i);it.rotation.y=r}
- it.visible=false;if(!settle(it,0,.3)){if(fresh)drop(it);say('もう置く場所がないみたい。どれかしまってみて');return}
+ it.visible=false;it.userData.on=null;if(!settle(it,0,.3)){if(fresh)drop(it);say('もう置く場所がないみたい。どれかしまってみて');return}
  it.visible=true;sel=it.userData.id;release(it);save();ui();say('1つ置いたよ。ボタンで回す、床をタップで移動')};
 $('#shelf').append(b)}
 for(const id in saved){const k=id.split('#')[0],s=saved[id];if(id.includes('#')&&makers[k]&&Array.isArray(s)&&s[2]){const g=make(id,s[4]);g.position.set(s[0],FY,s[1]);g.rotation.y=+s[3]||0;size(g,s[5]);g.userData.col=okCol(s[6]);tint(g);g.visible=true}}
+for(const o of Object.values(items)){const d=saved[o.userData.id]?.[7];if(o.visible&&typeof d=='string'&&items[d]?.visible&&isDeck(items[d])&&!isDeck(o)){o.userData.on=d;o.position.y=levelY(items[d])}}
 for(const k in PETS){const b=document.createElement('button');b.dataset.k='a:'+k;b.innerHTML=(pics['a:'+k]?'<img alt="" src="'+pics['a:'+k]+'">':'')+'<small>'+PETS[k][0]+'</small><i></i>';
 b.onclick=e=>{sel=null;
 if(e.target.closest('em')){const A=pets.findLast(A=>A.pet==k);if(A){removePet(A);say(PETS[k][0]+'がおうちに帰ったよ')}}
@@ -467,22 +600,24 @@ const m=document.createElement('em');m.textContent='−';m.setAttribute('aria-la
 showCat();
 for(const it of Object.values(items))if(it.visible&&!fits(it,it.position.x,it.position.z)&&!settle(it,it.position.x,it.position.z))it.visible=false;
 }
-function stow(it){it.visible=false;size(it,1);it.userData.col={};tint(it);release(it);if(it.userData.id.includes('#'))drop(it);sel=null;ui();save();say('しまいました')}
-function ui(){if(colA&&(sel||!pets.includes(colA)||$('#shelf').style.display=='none'))colors(null);$('#rot [data-r=v]').style.display=['oak','cherry'].includes(items[sel]?.userData.key)?'':'none';$('#rot').style.display=sel&&items[sel]?.visible?'flex':'none';
-document.querySelectorAll('#shelf button').forEach(b=>{const k=b.dataset.k,an=k.startsWith('a:'),n=an?pets.filter(A=>'a:'+A.pet==k).length:Object.values(items).filter(o=>o.visible&&o.userData.key==k).length;b.classList.toggle('sel',!an&&!!sel&&items[sel]?.userData.key==k);b.style.opacity=n||an?1:.55;b.querySelector('i').textContent=n>1||an&&n?n:'';const m=b.querySelector('em');if(m)m.style.display=n?'block':'none'})}
+function stow(it){if(isDeck(it))for(const o of Object.values(items))if(o.visible&&o.userData.on==it.userData.id){it.visible=false;if(!goDown(o)){o.visible=false;o.userData.on=null}it.visible=true;release(o)}
+it.userData.on=null;it.visible=false;size(it,1);it.userData.col={};tint(it);release(it);if(it.userData.id.includes('#'))drop(it);sel=null;ui();save();say('しまいました')}
+function ui(){if(colA&&(sel||!pets.includes(colA)||$('#shelf').style.display=='none'))colors(null);$('#rot').style.display=sel&&items[sel]?.visible?'flex':'none';{const it=items[sel],u=$('#rot [data-r=u]');if(it){const d=deckOf(it);u.style.display=!isDeck(it)&&!isStair(it)&&(d||Object.values(items).some(o=>o.visible&&isDeck(o)))?'':'none';u.textContent=d?'1階へ':'2階へ'}}
+document.querySelectorAll('#shelf button').forEach(b=>{const k=b.dataset.k,an=k.startsWith('a:'),n=an?pets.filter(A=>'a:'+A.pet==k).length:Object.values(items).filter(o=>o.visible&&o.userData.key==k).length;b.classList.toggle('sel',!an&&!!sel&&items[sel]?.userData.key==k);b.querySelector('i').textContent=n>1||an&&n?n:'';const m=b.querySelector('em');if(m)m.style.display=n?'block':'none'})}
 document.querySelectorAll('#rot button').forEach(b=>b.onclick=()=>{const it=items[sel];if(b.dataset.r=='v'){if(it){const u=it.userData;u.v=(u.v+1)%TREES.length;for(const m of[...it.children]){it.remove(m);m.geometry.dispose();m.material.dispose()}makers[u.key](it);tint(it);save();say(TREES[u.v]+'（'+(u.v+1)+'/'+TREES.length+'）')}return}
 if(b.dataset.r[0]=='s'){if(it){const o=it.scale.x,i=SIZES.indexOf(o)+(b.dataset.r=='s+'?1:-1),p=it.position.clone();
 if(i<0||i>=SIZES.length){say(i<0?'これより小さくはできないよ':'これより大きくはできないよ');return}
-size(it,SIZES[i]);if(!settle(it,p.x,p.z)){size(it,o);it.position.copy(p);say('大きくする場所がないみたい');return}
+if(!riders(it,()=>{size(it,SIZES[i]);if(!settle(it,p.x,p.z)){size(it,o);it.position.copy(p);return false}return true})){say('大きくする場所がないみたい');return}
 release(it);for(const x of Object.values(items))if(x!==it&&x.visible)release(x);save();say(SIZEN[i])}return}
 if(b.dataset.r=='c'){if(it)paintUI(it);return}
-if(b.dataset.r=='x'){if(it)stow(it);return}const d=+b.dataset.r;if(d&&it){const r=it.rotation.y,p=it.position.clone();it.rotation.y+=d*Math.PI/8;if(!settle(it,p.x,p.z)){it.rotation.y=r;it.position.copy(p);say('ここでは回せないみたい')}release(it);save()}else{sel=null;ui()}});
+if(b.dataset.r=='u'){if(it){const was=deckOf(it);if(was?goDown(it):goUp(it)){release(it);save();say(was?'1階におろしたよ':'2階にのせたよ')}else say(was?'下に置く場所がないみたい':'2階に、これを置ける広さがないみたい');ui()}return}
+if(b.dataset.r=='x'){if(it)stow(it);return}const d=+b.dataset.r;if(d&&it){const r=it.rotation.y,p=it.position.clone();riders(it,()=>{it.rotation.y+=d*Math.PI/8;if(!settle(it,p.x,p.z)){it.rotation.y=r;it.position.copy(p);say('ここでは回せないみたい')}});release(it);save()}else{sel=null;ui()}});
 function release(it){put();for(const A of pets){use(A);
 if(st.mode=='walk'||st.on===it||st.next===it){st.mode='sit';st.t=1;st.segs=[];st.on=st.next=null;cat.position.y=FY}
 if(cat.position.y<FY+.05&&!free(cat.position.x,cat.position.z)){const p=route(cat.position,cat.position);if(p)cat.position.copy(p[0])}
 put()}}
 function setWorld(w){if(w==world)return;world=w;showFloor();
-tabs();try{localStorage.setItem('nekojar1world',w)}catch(e){}say('ゆかを'+document.querySelector('#tabs button[data-w='+w+']').textContent.replace(/^\S+ /,'')+'にしたよ')}
+if(mix&&mix.b==w){mix=null;saveMix();showFloor()}tabs();try{localStorage.setItem('nekojar1world',w)}catch(e){}say('ゆかを'+document.querySelector('#tabs button[data-w='+w+']').textContent.replace(/^\S+ /,'')+'にしたよ')}
 function tabs(){document.querySelectorAll('#tabs button[data-w]').forEach(b=>b.classList.toggle('sel',b.dataset.w==world))}
 let colA=null,paintId=null,partSel=null,flashT=0;
 const SW=[0xffffff,0xf1e3cf,0xc49a63,0x8b5a3c,0x5e3525,0x2f2a28,0x9b9da3,0xd9d4cc,0x9d3b36,0xc7453b,0xd98a7a,0xf2a0ae,0xf8cdd6,0xf29b38,0xf5d26b,0xfbeeb0,0x5f7f4f,0x93a17f,0xb8d8b0,0x8fc0c4,0x4f648c,0xa9c3e6,0xb9a0d8];
@@ -499,12 +634,36 @@ const apply=c=>{if(c==partSel)delete u.col[partSel];else u.col[partSel]=c;tint(i
 const sw=el('div','sw',r);for(const c of SW){const b=el('button','',sw);b.style.background=hex(c);b.setAttribute('aria-label',hex(c));b.onclick=()=>{apply(c);paintUI(it)}}
 const lb=el('label','',sw,'＋'),inp=el('input','',lb);inp.type='color';inp.value=hex(u.col[partSel]??partSel);inp.setAttribute('aria-label','すきな色をつくる');
 inp.oninput=()=>{apply(parseInt(inp.value.slice(1),16));const i=ps.querySelector('.sel i');if(i)i.style.background=inp.value};
-const f=el('div','foot',r);el('button','',f,'ここを元の色に').onclick=()=>{delete u.col[partSel];tint(it);save();paintUI(it)};el('button','',f,'ぜんぶ元の色に').onclick=()=>{u.col={};tint(it);save();paintUI(it)};
+const f=el('div','foot',r);if(u.id=='__floor'&&mix&&mix.b!=world){const o=paintFl==world?mix.b:world;el('button','',f,flName(o)+'を塗る').onclick=()=>{paintFl=o;paintUI(FLOORS[o])}}el('button','',f,'ここを元の色に').onclick=()=>{delete u.col[partSel];tint(it);save();paintUI(it)};el('button','',f,'ぜんぶ元の色に').onclick=()=>{u.col={};tint(it);save();paintUI(it)};
+if(u.id=='__floor')seg(r,'col');
 ps.scrollLeft=old;const sb=ps.querySelector('.sel');if(sb&&(sb.offsetLeft-ps.offsetLeft<ps.scrollLeft||sb.offsetLeft-ps.offsetLeft+sb.offsetWidth>ps.scrollLeft+ps.clientWidth))ps.scrollLeft=sb.offsetLeft-ps.offsetLeft-40}
 function setFc(fc){for(const k in FLOORS){const g=FLOORS[k];g.userData.key='fl_'+k;g.userData.id='__floor';g.userData.col={...(fc&&fc[k])};tint(g)}saveFc()}
 function getFc(){const o={};for(const k in FLOORS){const c=FLOORS[k].userData.col;if(c&&Object.keys(c).length)o[k]={...c}}return o}
 function saveFc(){try{localStorage.setItem('nekojar1fc',JSON.stringify(getFc()))}catch(e){}}
-function paintTap(e){const it=paintId=='__floor'?FLOORS[world]:items[paintId];if(!it)return;const hh=cast(e,[it]).find(x=>x.object.isMesh);if(!hh)return;
+let paintFl=null;
+function saveMix(){try{mix?localStorage.setItem('nekojar1mix',JSON.stringify(mix)):localStorage.removeItem('nekojar1mix')}catch(e){}}
+const flName=k=>document.querySelector('#tabs button[data-w='+k+']').textContent.replace(/^\S+ /,'');
+function seg(r,cur){const d=document.createElement('div');d.className='seg';
+for(const[k,n]of[['pick','えらぶ'],['mix','くみあわせ'],['col','色']]){const b=document.createElement('button');b.type='button';b.textContent=n;b.classList.toggle('sel',k==cur);b.onclick=()=>{if(k==cur)return;
+ if(paintId){save();paintUI(null)}
+ if(k=='col'){mixUI(false);paintFl=world;paintUI(FLOORS[world])}else mixUI(k)};d.append(b)}
+r.prepend(d)}
+let mixTab='pick';
+function mixUI(on){const r=$('#mix');r.style.display=on?'flex':'none';$('#panel').style.visibility=on?'hidden':'';if(!on)return;if(typeof on=='string')mixTab=on;sel=null;ui();colors(null);
+const el=(t,c,p,tx)=>{const e=document.createElement(t);if(c)e.className=c;if(tx!=null)e.textContent=tx;p.append(e);return e};
+const old=r.querySelector('.row')?.scrollLeft||0;r.textContent='';
+const set=m=>{mix=okMix(m);showFloor();saveMix();mixUI(true)};
+if(mixTab=='pick'){const h=el('header','',r);el('span','',h,'好きな床を選んでね');el('button','ok',h,'できた').onclick=()=>mixUI(false);
+ const gr=el('div','grid',r);document.querySelectorAll('#tabs button[data-w]').forEach(t=>el('button',t.dataset.w==world?'sel':'',gr,t.textContent).onclick=()=>{t.click();mixUI(true)});seg(r,'pick');return}
+const h=el('header','',r);el('span','',h,flName(world)+' と、何を組み合わせる？');el('button','ok',h,'できた').onclick=()=>mixUI(false);
+const a=el('div','row',r);el('button',mix?'':'sel',a,'なし').onclick=()=>set(null);
+document.querySelectorAll('#tabs button[data-w]').forEach(t=>{const k=t.dataset.w;if(k==world)return;el('button',mix?.b==k?'sel':'',a,t.textContent).onclick=()=>set({s:0,r:0,...mix,b:k})});
+a.scrollLeft=old;
+if(mix&&mix.b!=world){el('small','',r,'分け方');const s=el('div','three',r);['はんぶん','まんなか','川'].forEach((n,i)=>el('button',mix.s==i?'sel':'',s,n).onclick=()=>set({...mix,s:i}));
+ const f=el('div','two',r);el('button','',f,'↻ 向きを変える').onclick=()=>set({...mix,r:mix.r+1});
+ el('button','',f,'⇄ 入れかえる').onclick=()=>{const b=mix.b;mix.b=world;world=b;try{localStorage.setItem('nekojar1world',world)}catch(e){}tabs();set(mix)}}
+seg(r,'mix')}
+function paintTap(e){const it=paintId=='__floor'?FLOORS[paintFl]:items[paintId];if(!it)return;const hh=cast(e,[it]).find(x=>x.object.isMesh);if(!hh)return;
 const o=hh.object.userData.o;if((PARTS[it.userData.key]||[]).some(q=>q[0]==o)){partSel=o;paintUI(it);flash(it,o)}}
 function colors(A){colA=A&&COLORS[A.pet]&&pets.includes(A)?A:null;const c=$('#col');c.textContent='';c.style.display=colA?'flex':'none';if(!colA)return;
 const r0=document.createElement('div'),r1=document.createElement('div'),r2=document.createElement('div');c.append(r1,r2);
@@ -632,11 +791,26 @@ let st;
 load();
 {let l=null;try{l=JSON.parse(localStorage.getItem('nekojar1pets'))}catch(e){}
 if(!Array.isArray(l)){let k='cat';try{k=localStorage.getItem('nekojar1pet')||k}catch(e){}l=[k]}setPets(l)}
-{let f=null;try{f=JSON.parse(localStorage.getItem('nekojar1fc'))}catch(e){}setFc(f)}
-$('#fcbtn').onclick=()=>paintUI(FLOORS[world]);
+{let f=null;try{f=JSON.parse(localStorage.getItem('nekojar1fc'));mix=okMix(JSON.parse(localStorage.getItem('nekojar1mix')))}catch(e){}setFc(f);showFloor()}
+$('#fcbtn').onclick=()=>{if(picking)pick(false);if(bgOpen)pickBg(false);if(styOpen)pickSty(false);mixUI('pick')};
+
 ui();tabs();document.querySelectorAll('#tabs button[data-w]').forEach(b=>b.onclick=()=>setWorld(b.dataset.w));
+const at_=(o,x,y,z)=>new THREE.Vector3(x,y,z).multiplyScalar(o.scale.x).applyAxisAngle(new THREE.Vector3(0,1,0),o.rotation.y).add(o.position);
+const stairPts=o=>[1,3,5].map(i=>at_(o,0,DH*(i+1)/6,.88-1.76/6*(i+.5)));
+function stairFor(D,q){return Object.values(items).filter(o=>{if(!o.visible||!isStair(o)||deckOf(o)||Math.abs(o.scale.x-D.scale.x)*DH>.5)return false;
+ const t=stairPts(o)[2],b=box(D),dx=t.x-b.x,dz=t.z-b.z;return Math.hypot(Math.max(0,Math.abs(b.c*dx-b.n*dz)-b.hx),Math.max(0,Math.abs(b.n*dx+b.c*dz)-b.hz))<.55}).sort((a,b)=>a.position.distanceTo(q)-b.position.distanceTo(q))[0]}
+function hopOff(D,from){const b=box(D);let best=null;
+ for(const m of[.5,.9,1.4]){for(const[i,j]of[[1,0],[-1,0],[0,1],[0,-1]])for(const f of[-.6,0,.6]){
+  const P=(u,v,y)=>new THREE.Vector3(b.x+b.c*u+b.n*v,y,b.z-b.n*u+b.c*v),
+  e=P(i?i*(b.hx-.12):f*b.hx,j?j*(b.hz-.12):f*b.hz,levelY(D)),l=P(i?i*(b.hx+m):f*b.hx,j?j*(b.hz+m):f*b.hz,FY);
+  if(free(l.x,l.z)&&(!best||from.distanceTo(e)<from.distanceTo(best[0])))best=[e,l]}
+  if(best)break}
+ return best}
+const deckUnder=o=>o?(isDeck(o)?o:deckOf(o)):null;
 function decide(){const others=pets.filter(A=>A!==ctx),taken=new Set(others.flatMap(A=>[A.st.on,A.st.next]));
-const c=Object.values(items).filter(g=>g.visible&&g!==st.on&&!taken.has(g)&&(g.scale.x>.8||g.userData.spot[1]<.05));
+const c=Object.values(items).filter(g=>{if(!g.visible||g===st.on||taken.has(g)||!(g.scale.x>.8||g.userData.spot[1]<.05))return false;
+ if(isDeck(g)&&Object.values(items).some(o=>o.visible&&o.userData.on==g.userData.id))return false;
+ const D=deckUnder(g);return !D||!!stairFor(D,D.position)});
 let g=c[Math.random()*c.length|0];
 let p=new THREE.Vector3(.25,FY,.4);
 const naps=others.filter(A=>A.st.mode=='sleep'&&A.cat.position.y<FY+.05);let buddy=null;
@@ -646,12 +820,17 @@ if(buddy){g=null;p=buddy}
 else if(!g)for(let i=0;i<30;i++){const x=(Math.random()-.5)*4,z=(Math.random()-.5)*4;if(free(x,z)){p.set(x,FY,z);break}}
 if(g)p=new THREE.Vector3(...g.userData.spot).multiplyScalar(g.scale.x).applyAxisAngle(new THREE.Vector3(0,1,0),g.rotation.y).add(g.position);
 const up=p.y>FY+.05,segs=[];let cur=cat.position.clone();
-const add=(b,jump)=>{const d=cur.distanceTo(b);if(d<.02)return;segs.push({a:cur,b,jump,dur:jump?.95:d/(.27+Math.random()*.13)});cur=b};
+const add=(b,jump)=>{const d=cur.distanceTo(b);if(d<.02)return;segs.push({a:cur,b,jump,dur:jump?(d<1?.7:.95):d/(.27+Math.random()*.13)});cur=b};
 const rest=(kind,dur)=>segs.push({a:cur,b:cur,kind,dur});
-if(cur.y>FY+.05){const l=route(cur,p);if(!l){st.t=3;return}add(l[0],true)}
-const path=route(cur,p);if(!path){st.t=3;return}
+if(cur.y>FY+.05){const was=st.on&&st.on.visible?st.on:null,D=deckUnder(was),
+ s_=was&&isStair(was)&&!deckOf(was)?was:D?stairFor(D,cur):null,off=D&&!s_?hopOff(D,cur):null;
+ if(s_){const t=stairPts(s_);add(t[2],true);add(t[1],true);add(t[0],true);add(at_(s_,0,0,1.25),true);cur.y=FY}
+ else if(off){add(off[0],false);add(off[1],true)}
+ else{const l=route(cur,p);if(!l){st.t=3;return}add(l[0],true)}}
+const D=deckUnder(g),via=g&&isStair(g)&&!deckOf(g)?g:D?stairFor(D,p):null,foot=via?at_(via,0,0,1.25):p;
+const path=route(cur,foot);if(!path){st.t=3;return}
 path.forEach((q,i)=>{add(q,false);if(i==0&&path.length>2||i==1&&path.length>3){if(Math.random()<.6)rest('look',1.6+Math.random()*1.8)}});
-if(up){rest('wiggle',1.3);add(p,true)}
+if(up){rest('wiggle',1.3);if(via)stairPts(via).forEach(q=>add(q,true));add(p,true)}
 st={...st,mode:'walk',next:g||null,on:null,segs,u:0}}
 const hearts=[];
 function heart(){const s=new THREE.Shape();s.moveTo(0,-.1);s.bezierCurveTo(-.22,.06,-.1,.22,0,.08);s.bezierCurveTo(.1,.22,.22,.06,0,-.1);
@@ -745,10 +924,10 @@ if(!lib.jars.some(j=>j.id==lib.cur))lib.cur=lib.jars[0].id;
 function keep(){try{localStorage.setItem(LK,JSON.stringify(lib))}catch(e){say('この端末に保存できませんでした')}}
 function thumb(){const o=[yaw,pitch,zoom],ol=lift,op=pan;yaw=.55;pitch=.5;zoom=1;lift=pan=0;place();const vo=C.view&&{...C.view};C.clearViewOffset();draw();const d=R.domElement,m=Math.min(d.width,d.height),c=document.createElement('canvas');c.width=c.height=260;const x=c.getContext('2d');x.imageSmoothingEnabled=sty!='dot';x.drawImage(d,(d.width-m)/2,(d.height-m)/2,m,m,0,0,260,260);[yaw,pitch,zoom]=o;lift=ol;pan=op;place();if(vo?.enabled)C.setViewOffset(vo.fullWidth,vo.fullHeight,vo.offsetX,vo.offsetY,vo.width,vo.height);draw();return c.toDataURL('image/jpeg',.8)}
 function stash(){const j=lib.jars.find(j=>j.id==lib.cur);save();
-j.data={all:mem.all,pets:pets.map(spec),world,fc:getFc(),shape:Object.keys(SHAPES).find(k=>SHAPES[k]==shape),bg:bgKey,sty};j.thumb=thumb();keep()}
+j.data={all:mem.all,pets:pets.map(spec),world,fc:getFc(),mix:mix||undefined,shape:Object.keys(SHAPES).find(k=>SHAPES[k]==shape),bg:bgKey,sty};j.thumb=thumb();keep()}
 function openJar(j){lib.cur=j.id;const d=j.data;
 mem.all=d.all||undefined;try{d.all?localStorage.setItem(KEY.all,JSON.stringify(d.all)):localStorage.removeItem(KEY.all)}catch(e){}
-world=Object.hasOwn(FLOORS,d.world)?d.world:'room';setFc(d.fc);try{localStorage.setItem('nekojar1world',world)}catch(e){}
+world=Object.hasOwn(FLOORS,d.world)?d.world:'room';setFc(d.fc);mix=okMix(d.mix);saveMix();try{localStorage.setItem('nekojar1world',world)}catch(e){}
 sel=null;load();ui();tabs();setShape(d.shape);setBg(d.bg);setSty(d.sty);setPets(d.pets||[d.pet||'cat']);ui();
 keep();cab(false);say(j.name+'をひらいたよ')}
 function blank(){const e=w=>Object.fromEntries(DEFS[w].map(d=>[d[0],[0,0,false,d[5],0]]));lib.n=(lib.n||lib.jars.length)+1;
@@ -759,11 +938,18 @@ const ul=$('#cab ul');ul.textContent='';
 const el=(t,c,p,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;p.append(e);return e};
 for(const j of lib.jars){const li=el('li',j.id==lib.cur?'cur':'',ul),b=el('button','j',li);b.setAttribute('aria-label',j.name+'をひらく');
  if(typeof j.thumb=='string'&&j.thumb.startsWith('data:image/'))b.style.backgroundImage='url('+j.thumb+')';
- b.onclick=()=>j.id==lib.cur?cab(false):openJar(j);el('span','nm',li,j.name);
+ b.onclick=()=>j.id==lib.cur?cab(false):openJar(j);const nm=el('button','nm',li);el('span','',nm,j.name);el('i','',nm,'✎');nm.setAttribute('aria-label',j.name+'の名前を変える');nm.onclick=()=>rename(j,nm);
  if(lib.jars.length>1){const x=el('button','del',li,'×');x.setAttribute('aria-label',j.name+'を削除');x.onclick=()=>{const a=el('div','ask',li);el('div','',a,j.name+'を削除する？元には戻せません');
   el('button','',a,'削除する').onclick=()=>{const was=j.id==lib.cur;lib.jars=lib.jars.filter(o=>o!==j);if(was){openJar(lib.jars[0])}else keep();cab(true)};
   el('button','',a,'やめる').onclick=()=>a.remove()}}}
 const li=el('li','',ul),n=el('button','j new',li,'＋ 新しい瓶');n.onclick=()=>{if(lib.jars.length>=24){say('棚がいっぱいです');cab(false);return}blank()}}
+function rename(j,nm){const i=document.createElement('input');i.className='nmin';i.value=j.name;i.maxLength=20;i.setAttribute('aria-label','瓶の名前');i.enterKeyHint='done';
+let done=false;const end=ok=>{if(done)return;done=true;const v=i.value.trim();
+ if(ok&&v&&v!=j.name){j.name=v;keep();say('「'+v+'」にしたよ')}
+ nm.querySelector('span').textContent=j.name;nm.setAttribute('aria-label',j.name+'の名前を変える');const li=i.parentNode;i.replaceWith(nm);
+ li?.querySelector('.j')?.setAttribute('aria-label',j.name+'をひらく');li?.querySelector('.del')?.setAttribute('aria-label',j.name+'を削除')};
+i.onkeydown=e=>{e.stopPropagation();if(e.isComposing||e.keyCode==229)return;if(e.key=='Enter'){e.preventDefault();end(true)}else if(e.key=='Escape')end(false)};
+i.onblur=()=>end(true);nm.replaceWith(i);i.focus();i.select()}
 const MK='nekojar1me';let me={name:'',icon:'cat',best:null,img:null};
 const okImg=t=>typeof t=='string'&&t.startsWith('data:image/'),picKey=x=>x.startsWith('f:')?x.slice(2):'a:'+x;
 const ICONS=[['ねこ',['cat','cat:1:0:0','cat:2:1:0','cat:3:0:0','cat:4:1:0','cat:0:3:0','cat:3:4:0','cat:0:0:1','cat:2:0:2','cat:1:0:3','cat:0:0:4','cat:4:1:5']],
@@ -792,6 +978,7 @@ if(view=='main'){const c=el('div','card',body),ic=el('button','ic',c);ic.setAttr
  if(j){b.classList.add('has');b.setAttribute('aria-label',j.name);if(good(j.thumb))b.style.backgroundImage='url('+j.thumb+')';el('div','nm',c,j.name);el('button','sub',c,'変える').onclick=()=>profile('best')}
  else b.textContent='＋ お気に入りの瓶を選ぶ';
  b.onclick=()=>profile('best');
+ backupUI(body);
 }else{const g=el('div','pick',body);
  if(view=='icon'){const fi=el('input','',body);fi.type='file';fi.accept='image/*';fi.style.display='none';fi.onchange=()=>pickFile(fi.files[0]);
   const up=el('button','up'+(me.icon=='img'?' sel':''),g),pv=el('i','',up,okImg(me.img)?'':'📷');if(okImg(me.img))pv.style.backgroundImage='url('+me.img+')';
@@ -802,10 +989,57 @@ if(view=='main'){const c=el('div','card',body),ic=el('button','ic',c);ic.setAttr
   for(const[t,list]of groups){if(!list.length)continue;el('p','',g,t);for(const x of list){const b=el('button',x==me.icon?'sel':'',g),im=el('img','',b);im.alt='';im.src=pics[picKey(x)]||'';b.onclick=()=>{me.icon=x;keepMe();profile('main')}}}
  }else for(const j of lib.jars){const b=el('button',j.id==me.best?'sel':'',g);b.setAttribute('aria-label',j.name);if(good(j.thumb))b.style.backgroundImage='url('+j.thumb+')';el('span','',b,j.name);b.onclick=()=>{me.best=j.id;keepMe();profile('main')}}
 }}
+const BK='nekojar1bk';
+function backupUI(body,note,bad){body.querySelector('.bk')?.remove();
+const el=(t,c,p,tx)=>{const e=document.createElement(t);if(c)e.className=c;if(tx!=null)e.textContent=tx;p.append(e);return e};
+const c=el('div','bk',body);el('h2','',c,'バックアップ');
+el('p','',c,'瓶は、この端末のこのブラウザに入っています。消えたときや機種変更のために、ときどき保存ファイルを作っておくと安心です。');
+el('button','main',c,'保存ファイルを作る').onclick=()=>exportJars(body);
+const fi=el('input','',c);fi.type='file';fi.accept='.json,application/json';fi.style.display='none';fi.onchange=()=>{const f=fi.files[0];fi.value='';if(f)readBackup(f,body)};
+el('button','',c,'保存ファイルを読みこむ').onclick=()=>fi.click();
+let d=null;try{d=localStorage.getItem(BK)}catch(e){}
+if(d)el('small','',c,'最後に作った日：'+d);
+if(note){const n=el('p',bad?'note bad':'note',c,note);n.setAttribute('role','status');n.scrollIntoView({block:'nearest'})}
+return c}
+async function exportJars(body){stash();
+const t=new Date(),z=n=>String(n).padStart(2,'0'),day=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate());
+const f=new File([JSON.stringify({app:'mofubin',v:1,lib,me})],'mofubin-'+day+'.json',{type:'application/json'});
+let how='「ダウンロード」に '+f.name+' を保存したよ';
+try{if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]})){await navigator.share({files:[f]});how='保存ファイルを作ったよ'}
+else throw 0}
+catch(e){if(e?.name=='AbortError')return;
+ const u=URL.createObjectURL(f),a=document.createElement('a');a.href=u;a.download=f.name;a.click();setTimeout(()=>URL.revokeObjectURL(u),30000)}
+try{localStorage.setItem(BK,day)}catch(e){}
+backupUI(body,how)}
+async function readBackup(f,body){let o=null;
+try{o=JSON.parse(await f.text())}catch(e){}
+const obj=x=>x&&typeof x=='object'&&!Array.isArray(x);
+const list=o?.app=='mofubin'&&Array.isArray(o.lib?.jars)?o.lib.jars.filter(j=>obj(j)&&obj(j.data)&&(j.data.all==null||obj(j.data.all)&&Object.values(j.data.all).every(Array.isArray))):[];
+if(!list.length){backupUI(body,'これは、もふびんの保存ファイルじゃないみたい',true);return}
+const c=backupUI(body,'瓶が '+list.length+' 個入っています。今ある瓶はそのまま残して、ここに足します。');
+const r=document.createElement('div');r.className='ask2';c.append(r);
+const y=document.createElement('button');y.className='main';y.textContent='読みこむ';
+const n=document.createElement('button');n.textContent='やめる';n.onclick=()=>backupUI(body);
+y.onclick=()=>{stash();const next={...lib,jars:[...lib.jars]},ids={};let added=0,same=0,full=0;
+ for(const j of list){const d=j.data,data={all:d.all||undefined,pets:Array.isArray(d.pets)?d.pets.map(String).slice(0,8):['cat'],world:String(d.world),fc:obj(d.fc)?d.fc:{},mix:okMix(d.mix)||undefined,shape:Object.hasOwn(SHAPES,d.shape)?d.shape:'round',bg:String(d.bg),sty:String(d.sty||'mini')};
+  const twin=next.jars.find(x=>x.data&&JSON.stringify(x.data)==JSON.stringify(data));
+  if(twin){ids[j.id]=twin.id;same++;continue}
+  if(next.jars.length>=24){full++;continue}
+  let id=String(j.id);if(next.jars.some(x=>x.id==id))id=nid();ids[j.id]=id;
+  let name=String(j.name||'瓶').slice(0,40);if(next.jars.some(x=>x.name==name))name+='（復元）';
+  next.jars.push({id,name,data,thumb:okImg(j.thumb)?j.thumb:undefined});added++}
+ next.n=Math.max(next.n||0,next.jars.length);
+ try{localStorage.setItem(LK,JSON.stringify(next))}catch(e){backupUI(body,'この端末の空きが足りなくて、読みこめませんでした。今の瓶はそのままです',true);return}
+ lib=next;const m=o.me;
+ if(obj(m)&&!me.name&&me.icon=='cat'&&!me.img){me={name:String(m.name||'').slice(0,20),icon:String(m.icon||'cat'),best:ids[m.best]||null,img:okImg(m.img)?m.img:null};keepMe()}
+ profile('main');
+ backupUI(root(),added?'瓶を '+added+' 個もどしたよ。棚にならんでいます'+(full?'（棚がいっぱいで '+full+' 個は入りませんでした）':''):full?'棚がいっぱいで入りませんでした。いらない瓶をしまってから、もう一度どうぞ':'この瓶は、もう全部ここにあるよ',!added&&!!full)};
+r.append(y,n);y.scrollIntoView({block:'nearest'})}
+const root=()=>$('#me .body');
 $('#mebtn').onclick=()=>{stash();profile('main')};
 $('#cabbtn').onclick=()=>{stash();cab(true)};
 $('#cabclose').onclick=()=>cab(false);
-$('#top').addEventListener('click',()=>{colors(null);if(paintId){save();paintUI(null)}},true);
+$('#top').addEventListener('click',()=>{colors(null);if($('#mix').style.display=='flex')mixUI(false);if(paintId){save();paintUI(null)}},true);
 // input
 const ray=new THREE.Raycaster(),P=new Map();let g=null,lastTap=0;
 function cast(e,o){ray.setFromCamera({x:e.clientX/innerWidth*2-1,y:1-e.clientY/innerHeight*2},C);return ray.intersectObjects(o,true).filter(h=>{for(let a=h.object;a;a=a.parent)if(!a.visible&&a!==floor)return false;return true})}
@@ -823,7 +1057,9 @@ if(it&&!onCat)g.timer=setTimeout(()=>{if(g&&g.moved<8){g.mode='carry';say('そ�
 cv.addEventListener('pointermove',e=>{const q=P.get(e.pointerId);if(!q||!g)return;const dx=e.clientX-q.x,dy=e.clientY-q.y;q.x=e.clientX;q.y=e.clientY;
 if(g.mode=='pinch'){if(P.size==2){const[a,b]=[...P.values()];zoom=Math.min(1.3,Math.max(.5,g.z*g.d/Math.max(20,Math.hypot(a.x-b.x,a.y-b.y))));const mx=(a.x+b.x)/2,my=(a.y+b.y)/2;if(g.my!=null)grabView(mx-g.mx,my-g.my);g.mx=mx;g.my=my}return}
 g.moved+=Math.abs(dx)+Math.abs(dy);if(g.moved>8)clearTimeout(g.timer);
-if(g.mode=='carry'){const p=floorAt(e);if(p){const q=g.it.position;if(fits(g.it,p.x,p.z))q.set(p.x,FY,p.z);else if(fits(g.it,p.x,q.z))q.x=p.x;else if(fits(g.it,q.x,p.z))q.z=p.z}}
+if(g.mode=='carry'){const it=g.it,q=it.position,u=it.userData;let up=null;
+if(!isDeck(it)&&u.key!='stairs'){const h=cast(e,Object.values(items).filter(o=>o.visible&&isDeck(o)))[0],d=h&&owner(h.object);if(d){const l=jar.worldToLocal(h.point.clone());if(l.y>levelY(d)-.2&&fits(it,l.x,l.z,it.rotation.y,d)){u.on=d.userData.id;q.set(l.x,levelY(d),l.z);up=d}}}
+if(!up){const p=floorAt(e);if(p){if(u.on){if(fits(it,p.x,p.z,it.rotation.y,null)){u.on=null;q.set(p.x,FY,p.z)}}else riders(it,()=>{if(fits(it,p.x,p.z))q.set(p.x,FY,p.z);else if(fits(it,p.x,q.z))q.x=p.x;else if(fits(it,q.x,p.z))q.z=p.z})}}}
 else if(g.mode=='pet'){g.rub+=Math.abs(dx)+Math.abs(dy);if(g.rub>55&&pets.includes(g.who)){g.rub=0;use(g.who);heart();st.love=1.5;say(PETS[pet][1])}}
 else if(g.mode=='lift'){grabView(dx,dy)}
 else if(g.mode=='orbit'){yaw-=dx*.008;pitch=Math.min(1.15,Math.max(.08,pitch+dy*.005))}});
@@ -833,7 +1069,7 @@ if(g.mode=='carry'){release(g.it);save()}
 else if(g.moved<10&&e.type=='pointerup'){
  if(paintId){paintTap(e);g=null;return}
  if(g.onCat){if(pets.includes(g.who)){if(!stopped){use(g.who);heart();st.love=1.5;say(PETS[g.who.pet][1])}sel=null;ui();colors(g.who)}}
- else if(sel){const it=items[sel];if(g.it===it){stow(it);g=null;return}else{const p=floorAt(e);if(p){if(settle(it,p.x,p.z))it.visible=true;else say('置く場所がないみたい。家具をよけてみて')}}
+ else if(sel){const it=items[sel];if(g.it===it){sel=null;ui();g=null;return}else if(g.it&&isDeck(g.it)&&!isDeck(it)&&!isStair(it)&&deckOf(it)!==g.it){const o=it.userData.on,q=it.position.clone();it.userData.on=g.it.userData.id;if(settle(it,g.it.position.x,g.it.position.z)){release(it);save();say('2階にのせたよ')}else{it.userData.on=o;it.position.copy(q);say('2階に、これを置ける広さがないみたい')}sel=null;ui();g=null;return}else if(g.it){sel=g.it.userData.id;ui();say('ボタンで回せるよ');g=null;return}else{const p=floorAt(e);if(p){const o=it.userData.on;it.userData.on=null;if(riders(it,()=>settle(it,p.x,p.z)))it.visible=true;else if((it.userData.on=o),1)say('置く場所がないみたい。家具をよけてみて')}}
   release(it);sel=null;ui();save()}
  else if(g.it){sel=g.it.userData.id;ui();say('ボタンで回せるよ')}
  else{const n=performance.now();if(n-lastTap<400&&cast(e,[glass]).length){lastTap=0;if(!stopped){for(const A of pets)A.st.awake=3;say('ん…？')}else say('いまは時間が止まっているよ')}else lastTap=n}}
@@ -843,7 +1079,7 @@ cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(1.3,Math.max(.5
 // loop
 let T=0;const cl=new THREE.Clock();
 function update(dt){T+=dt;
-put();for(const A of pets){use(A);animal(dt);put()}
+put();for(const A of pets){use(A);animal(dt);glassFit(dt);put()}
 worldUpdate(dt)}
 function animal(dt){
 const air=st.mode=='walk'&&!!st.segs?.[0]?.jump;
@@ -878,6 +1114,22 @@ lerp(head.rotation,'y',look);
 torso.scale.y=(pg_?1.32:.88)+Math.sin(T*(sleeping?1.8:2.6))*.025;
 tail.rotation.y=sleeping?Math.sin(T*.7)*.03:Math.sin(T*2.2)*(tailUp.visible?.25:.06);
 }
+function glassR(x,y,z){let r=-1;const p=shape.pts;
+for(let i=1;i<p.length;i++){const[a,b]=p[i-1],[c,d]=p[i];if((y-b)*(y-d)<=0)r=Math.max(r,b==d?Math.max(a,c):a+(c-a)*(y-b)/(d-b))}
+if(r<0)return 1e9;
+if(shape.seg){const s=6.283185/shape.seg,a=Math.atan2(x,z);r*=Math.cos(s/2)/Math.cos(((a%s)+s)%s-s/2)}
+return r}
+const gv=new THREE.Vector3(),gm=new THREE.Matrix4();
+function glassFit(dt){const b=body.position,px=b.x,pz=b.z;b.x=b.z=0;
+cat.updateWorldMatrix(true,true);gm.copy(jar.matrixWorld).invert();const pts=[];
+body.traverseVisible(m=>{if(!m.isMesh)return;const a=m.geometry.attributes.position,k=Math.max(1,a.count/28|0);
+ for(let i=0;i<a.count;i+=k){gv.fromBufferAttribute(a,i).applyMatrix4(m.matrixWorld).applyMatrix4(gm);pts.push(gv.x,gv.y,gv.z)}});
+let ox=0,oz=0;
+for(let n=0;n<6;n++){let w=0,wx=0,wz=0;
+ for(let i=0;i<pts.length;i+=3){const x=pts[i]+ox,z=pts[i+2]+oz,r=Math.hypot(x,z),o=r-glassR(x,pts[i+1],z)+.07;if(o>w&&r>.01){w=o;wx=x/r;wz=z/r}}
+ if(w<.005)break;ox-=wx*w;oz-=wz*w}
+const c=Math.cos(cat.rotation.y),n=Math.sin(cat.rotation.y),k=cat.scale.x,tx=(c*ox-n*oz)/k,tz=(n*ox+c*oz)/k,
+ f=Math.min(1,dt*(tx*tx+tz*tz>px*px+pz*pz?14:4));b.x=px+(tx-px)*f;b.z=pz+(tz-pz)*f}
 function worldUpdate(dt){
 const a=pg.attributes.position;for(let i=0;i<N;i++){let y=a.getY(i)-dt*fall*(.8+(i%5)*.17);if(y<-8)y=8;a.setY(i,y);if(weather=='sakura')a.setX(i,a.getX(i)+Math.sin(T*1.3+i)*dt*.7)}a.needsUpdate=true;
 updateClouds(dt);
